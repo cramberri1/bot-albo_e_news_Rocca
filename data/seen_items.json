@@ -11796,14 +11796,34 @@
     "identity_version": 2,
     "primary_id": "v2:7db2948cd72ad82d3c1062bb",
     "legacy_ids": [
-      "dfcfbccf9f479670"
+      "dfcfbccf9f479670",
+      "v2:7db2948cd72ad82d3c1062bb"
     ],
     "title": "Reperibilità dicembre 26 Dip.to Prevenzione ASL AV",
     "num_pub": "651",
     "tipo": "REPERIBILITA'  DEL PERSONALE",
     "sender": "ASL DIPARTIMENTO E PREVENZIONE",
     "act_number": "",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "9b7b170eaec189c4e12edf45a58cc6fdfbb861f85c92081b8c4ff21efe702200",
+    "revision_fingerprint": "9b7b170eaec189c4e12edf45a58cc6fdfbb861f85c92081b8c4ff21efe702200",
+    "revision_snapshot": {
+      "date": "30-11-2026",
+      "date_end": "31-12-2026",
+      "sender": "ASL DIPARTIMENTO E PREVENZIONE",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "68c02e81521b86986397c210cec000010f3607409ee40a71e4e993ef26fea878"
+      ],
+      "attachment_name_hashes": [
+        "82e58e8f7b6a2fb7"
+      ]
+    },
+    "revision": 1
   },
   "v2:6d7bd1e8f39a4c0d76f2d63a": {
     "notified": false,
