@@ -11832,14 +11832,56 @@
     "identity_version": 2,
     "primary_id": "v2:6d7bd1e8f39a4c0d76f2d63a",
     "legacy_ids": [
-      "aefebe515c7cebfb"
+      "aefebe515c7cebfb",
+      "v2:6d7bd1e8f39a4c0d76f2d63a"
     ],
     "title": "Autorizzazione ai fini del Vincolo idrogeologico",
     "num_pub": "650",
     "tipo": "SVINCOLO IDROGEOLOGICO",
     "sender": "SINDACO COMUNE DI ROCCABASCERANA",
     "act_number": "",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "e0e40d224e01d97a79d3750003681665f69d6a6052b46a4d778a2e8f85b09400",
+    "revision_fingerprint": "e0e40d224e01d97a79d3750003681665f69d6a6052b46a4d778a2e8f85b09400",
+    "revision_snapshot": {
+      "date": "30-11-2026",
+      "date_end": "14-12-2026",
+      "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 12,
+      "attachment_sha256": [
+        "25ef5759491c4dd3977048cb7335e54ac278018ccaa35e1316386c5d81fd0ec0",
+        "2a5c81454ad825797e57a5a865bffbeb64b12221fdac175b9f2f09cec51f7ecb",
+        "32c7ab6e9fe5439a601fe22c17d51c5127a3e8594515d37e60fe1c126b415954",
+        "38b53abd6fcc2ae4bed99bc199f6bd5073b32ef9ec26bec75f2f5e2ad5d6a5ec",
+        "861098844823e2fd3aa5af7cb7487739056be3a0d3a4bee1ec89914bf6fd970d",
+        "94a93ebb93696e4511a988609d3f422b931b96ab39c2b4427d3353a1d6fee488",
+        "a8ae648c2f56e78f8dc27083fc45fca776753dd5228de73934d35d41d687925e",
+        "c263d5b2a99754a3a56fcac559a774b5242898d401269dfa2b4955a1bfe31e14",
+        "c7fdc2f615d0b4876a310fbbdb38798650fb7b3dc74f5b1b6567505df01e47e4",
+        "c83fb391b315048b8bf9b11534275b790b8d855a50275abd136f33873af3eb41",
+        "d45ca9671828cf558fe044135ba64264ea0f50fc6af397b43be3caa705702373",
+        "d466cc421f2080ba1adf5f7602a90daa183d1d885a2063fd3764281c37d4226f"
+      ],
+      "attachment_name_hashes": [
+        "1af62d7a0a885870",
+        "1cf91e9bf46de645",
+        "244c71b0c05af2df",
+        "5ded434130337b0d",
+        "67afa0caaf148dde",
+        "72182ded30c44ce3",
+        "8bee8d9e7cdfa39b",
+        "96d456a791f0b1df",
+        "b4e68872fb652d0f",
+        "d9372b84e63d9d7a",
+        "e09e6762be33e2ca",
+        "e23254827062a3dd"
+      ]
+    },
+    "revision": 1
   },
   "v2:a96f9d3c4d85e47ba56d4bcb": {
     "notified": false,
