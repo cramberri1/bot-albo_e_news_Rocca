@@ -11917,5 +11917,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-01T12:07:00Z"
+  },
+  "v2:a95731ea6d15404e48fe062e": {
+    "notified": false,
+    "date": "01-12-2026",
+    "date_end": "16-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:a95731ea6d15404e48fe062e",
+    "legacy_ids": [
+      "98dd9667d5615553",
+      "v2:a95731ea6d15404e48fe062e"
+    ],
+    "title": "Collocamento presso idonea comunità di quattro minori con madre, su disposizione del tribunale dei Minori di Napoli - Affidamento ed impegno di spesa.",
+    "num_pub": "654",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "260",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "b78b4d638744a273bf9313050a80b4749c587b5ec3d1e53b9c011d66b449685f",
+    "revision_fingerprint": "b78b4d638744a273bf9313050a80b4749c587b5ec3d1e53b9c011d66b449685f",
+    "revision_snapshot": {
+      "date": "01-12-2026",
+      "date_end": "16-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "260",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "f86f075ef28ff212000d7b39a24f5ffae052026abed92dc40888f04204e83d90"
+      ],
+      "attachment_name_hashes": [
+        "bd369c837630a9d4"
+      ]
+    },
+    "revision": 1
   }
 }
