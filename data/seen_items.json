@@ -11741,5 +11741,72 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-11-30T12:31:12Z"
+  },
+  "v2:ef11083486da75a625d3459b": {
+    "notified": false,
+    "date": "01-12-2026",
+    "date_end": "16-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:ef11083486da75a625d3459b",
+    "legacy_ids": [
+      "93090c44eacee5b1"
+    ],
+    "title": "lavori di << Completamento della sistemazione esterna e la realizzazione di strutture a servizio dell 'attività esistente sita in Località Tuoro di Roccabascerana - Variante all'autorizzazione n. 703 del 12/02/2026 > >. Ditta: Società Agricola Bellar",
+    "num_pub": "652",
+    "tipo": "SVINCOLO IDROGEOLOGICO",
+    "sender": "SOCIETA' AGRICOLA BELLARIA SRL",
+    "act_number": "",
+    "register_number": ""
+  },
+  "v2:7db2948cd72ad82d3c1062bb": {
+    "notified": false,
+    "date": "30-11-2026",
+    "date_end": "31-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:7db2948cd72ad82d3c1062bb",
+    "legacy_ids": [
+      "dfcfbccf9f479670"
+    ],
+    "title": "Reperibilità dicembre 26 Dip.to Prevenzione ASL AV",
+    "num_pub": "651",
+    "tipo": "REPERIBILITA'  DEL PERSONALE",
+    "sender": "ASL DIPARTIMENTO E PREVENZIONE",
+    "act_number": "",
+    "register_number": ""
+  },
+  "v2:6d7bd1e8f39a4c0d76f2d63a": {
+    "notified": false,
+    "date": "30-11-2026",
+    "date_end": "14-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6d7bd1e8f39a4c0d76f2d63a",
+    "legacy_ids": [
+      "aefebe515c7cebfb"
+    ],
+    "title": "Autorizzazione ai fini del Vincolo idrogeologico",
+    "num_pub": "650",
+    "tipo": "SVINCOLO IDROGEOLOGICO",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "",
+    "register_number": ""
+  },
+  "v2:a96f9d3c4d85e47ba56d4bcb": {
+    "notified": false,
+    "identity_version": 2,
+    "primary_id": "v2:a96f9d3c4d85e47ba56d4bcb",
+    "legacy_ids": [
+      "616aa074043e7f2b"
+    ],
+    "title": "Comunicazione dati mensili art.31 comma 7 DPR 380/2001. Monitoraggio abusivismo mese di novembre 2026.",
+    "num_pub": "653",
+    "tipo": "ABUSIVISMO EDILIZIO",
+    "sender": "SEGRETARIO COMUNALE -SEDE-",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new"
   }
 }
