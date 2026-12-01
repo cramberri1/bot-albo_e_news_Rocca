@@ -11887,7 +11887,8 @@
     "identity_version": 2,
     "primary_id": "v2:a96f9d3c4d85e47ba56d4bcb",
     "legacy_ids": [
-      "616aa074043e7f2b"
+      "616aa074043e7f2b",
+      "v2:a96f9d3c4d85e47ba56d4bcb"
     ],
     "title": "Comunicazione dati mensili art.31 comma 7 DPR 380/2001. Monitoraggio abusivismo mese di novembre 2026.",
     "num_pub": "653",
@@ -11897,6 +11898,25 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": ""
+    "pending_version": "d4ea953c871d97714451fe149e632e6a026e3e3e164f3a4022dc60e696433d9c",
+    "date": "01-12-2026",
+    "date_end": "16-12-2026",
+    "expired": false,
+    "revision_fingerprint": "d4ea953c871d97714451fe149e632e6a026e3e3e164f3a4022dc60e696433d9c",
+    "revision_snapshot": {
+      "date": "01-12-2026",
+      "date_end": "16-12-2026",
+      "sender": "SEGRETARIO COMUNALE -SEDE-",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "6d4fceda87b83df9b32169a7ba5e3c9fd27801a57fd070fea2ced4bf7fa3c47d"
+      ],
+      "attachment_name_hashes": [
+        "246bbc6838e73ef2"
+      ]
+    },
+    "revision": 1
   }
 }
