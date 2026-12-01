@@ -11805,9 +11805,7 @@
     "sender": "ASL DIPARTIMENTO E PREVENZIONE",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "9b7b170eaec189c4e12edf45a58cc6fdfbb861f85c92081b8c4ff21efe702200",
+    "delivery_pending": false,
     "revision_fingerprint": "9b7b170eaec189c4e12edf45a58cc6fdfbb861f85c92081b8c4ff21efe702200",
     "revision_snapshot": {
       "date": "30-11-2026",
@@ -11823,7 +11821,8 @@
         "82e58e8f7b6a2fb7"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-01T11:47:54Z"
   },
   "v2:6d7bd1e8f39a4c0d76f2d63a": {
     "notified": false,
