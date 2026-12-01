@@ -11750,14 +11750,44 @@
     "identity_version": 2,
     "primary_id": "v2:ef11083486da75a625d3459b",
     "legacy_ids": [
-      "93090c44eacee5b1"
+      "93090c44eacee5b1",
+      "v2:ef11083486da75a625d3459b"
     ],
     "title": "lavori di << Completamento della sistemazione esterna e la realizzazione di strutture a servizio dell 'attività esistente sita in Località Tuoro di Roccabascerana - Variante all'autorizzazione n. 703 del 12/02/2026 > >. Ditta: Società Agricola Bellar",
     "num_pub": "652",
     "tipo": "SVINCOLO IDROGEOLOGICO",
     "sender": "SOCIETA' AGRICOLA BELLARIA SRL",
     "act_number": "",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "89061f1b79151112e6a97697b1e0f09b9dff72613516d468cfba1cae72d54658",
+    "revision_fingerprint": "89061f1b79151112e6a97697b1e0f09b9dff72613516d468cfba1cae72d54658",
+    "revision_snapshot": {
+      "date": "01-12-2026",
+      "date_end": "16-12-2026",
+      "sender": "SOCIETA' AGRICOLA BELLARIA SRL",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 6,
+      "attachment_sha256": [
+        "43fca90451a7b9d43ac4b7800312e6697ddc4735185e0ff125a4ad4974d36567",
+        "654b550f70f8b83aa167290c86f8723c943d014229927ca77efeb9b1bee3dd3a",
+        "9d5062f953b43165e04293524c56aacf85f5ced0efca7034342b44f66e352f44",
+        "cf40f3eb841a6b7cec88f71cf0476c7c16057942b5aec694e09776be7db2f4a9",
+        "dc1ba92263d96e865d7c70666a561d0ddd6fb3ab44b9a9ebcdb8f13b9c4f2c60",
+        "e750055f03eadab9ccf919ab5a62acbaa4519b8729ee8ede02d245fcfe0578f5"
+      ],
+      "attachment_name_hashes": [
+        "1727ffb4d2682b84",
+        "453b031982a8d907",
+        "c083d2424ea09cc3",
+        "e1177e77f200ba1b",
+        "e550542e6931d6fe",
+        "e7cbfb6aa025547a"
+      ]
+    },
+    "revision": 1
   },
   "v2:7db2948cd72ad82d3c1062bb": {
     "notified": false,
