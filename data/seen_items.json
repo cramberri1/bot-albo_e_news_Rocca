@@ -11993,5 +11993,44 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-02T11:53:31Z"
+  },
+  "v2:0853aee0938946b38c95527a": {
+    "notified": false,
+    "date": "02-12-2026",
+    "date_end": "17-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:0853aee0938946b38c95527a",
+    "legacy_ids": [
+      "98c65d26223f30b9",
+      "v2:0853aee0938946b38c95527a"
+    ],
+    "title": "Missione 4 - Istruzione e Ricerca - Componente 1 - Potenziamento dell'offerta dei servizi di istruzione: dagli asili nido alle Università - Investimento 1.3 \"Piano per le infrastrutture per lo sport nelle scuole\", finanziato dall'Unione europea - Next Generation EU. Finanziato dall'Unione europea - NextGeneration EU. Determina di liquidazione SALDO incentivi del personale interno dei lavori di \"REALIZZAZIONE DELLA NUOVA PALESTRA SCOLASTICA DELL'ISTITUTO COMPRENSIVO DON PEPPE DIANA -M.R. IMBRIANI\". CUP: G11B22000730006",
+    "num_pub": "656",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "76",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "c5cd445c6b76674f5bd12b7c9b0e5a96bb929fc372d20e709ea1d2ac7caa51fe",
+    "revision_fingerprint": "c5cd445c6b76674f5bd12b7c9b0e5a96bb929fc372d20e709ea1d2ac7caa51fe",
+    "revision_snapshot": {
+      "date": "02-12-2026",
+      "date_end": "17-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "76",
+      "register_number": "",
+      "attachment_count": 2,
+      "attachment_sha256": [
+        "34ae400902745b65bbbcf96a76f3318edab9f763407d23123fe8797b33b55ac1",
+        "b94c189559835e0cdcc959bf2fead60329d76bb8b98692550bb0a4c98dd5e00b"
+      ],
+      "attachment_name_hashes": [
+        "6a5faec4833af2a3",
+        "fa531547fc3747b6"
+      ]
+    },
+    "revision": 1
   }
 }
