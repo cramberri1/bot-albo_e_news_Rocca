@@ -11953,5 +11953,46 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-01T16:17:02Z"
+  },
+  "v2:c4869aace84e9969ff4a9b56": {
+    "notified": false,
+    "date": "02-12-2026",
+    "date_end": "08-02-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:c4869aace84e9969ff4a9b56",
+    "legacy_ids": [
+      "26edb8fb0d544359",
+      "v2:c4869aace84e9969ff4a9b56"
+    ],
+    "title": "Variazioni Colturali AGEA - Anno 2026 - Pubblicizzazione elenchi del Comune di ROCCABASCERANA  (H382) [D.L. 262/2006 E S.M.I.]",
+    "num_pub": "655",
+    "tipo": "AVVISO PUBBLICO",
+    "sender": "AGENZIA DELLE ENTRATE",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "c9fc5b2617c237d18c8d23a3113772b86173576119a9b6c04028dd0042723ac5",
+    "revision_fingerprint": "c9fc5b2617c237d18c8d23a3113772b86173576119a9b6c04028dd0042723ac5",
+    "revision_snapshot": {
+      "date": "02-12-2026",
+      "date_end": "08-02-2027",
+      "sender": "AGENZIA DELLE ENTRATE",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "0541ff6a67e46700a1d8196444c14ef50d9b3265fbc6112720a946d7f7396fea",
+        "2bc5d07414e28c2d5f1e1f2d7303a2e4f12c3abf6b116662c9b375b09eb701c0",
+        "b253dbe2d42e548d8f69c1abcd18413731a086f58d224daba4e2343880003816"
+      ],
+      "attachment_name_hashes": [
+        "1f6c27a2b28818a1",
+        "91aa08b2bcd59e3d",
+        "933203c015285d58"
+      ]
+    },
+    "revision": 1
   }
 }
