@@ -11971,9 +11971,7 @@
     "sender": "AGENZIA DELLE ENTRATE",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "c9fc5b2617c237d18c8d23a3113772b86173576119a9b6c04028dd0042723ac5",
+    "delivery_pending": false,
     "revision_fingerprint": "c9fc5b2617c237d18c8d23a3113772b86173576119a9b6c04028dd0042723ac5",
     "revision_snapshot": {
       "date": "02-12-2026",
@@ -11993,6 +11991,7 @@
         "933203c015285d58"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-02T10:50:35Z"
   }
 }
