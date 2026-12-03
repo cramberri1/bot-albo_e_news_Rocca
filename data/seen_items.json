@@ -12031,5 +12031,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-02T15:02:10Z"
+  },
+  "v2:ba23e623152a098d812244a5": {
+    "notified": false,
+    "date": "03-12-2026",
+    "date_end": "01-02-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:ba23e623152a098d812244a5",
+    "legacy_ids": [
+      "87babee9a47e3abd",
+      "v2:ba23e623152a098d812244a5"
+    ],
+    "title": "ORD.SIND.35/2026 Ordinanza contingibile ed urgente in materia di circolazione stradale: Grave movimento franoso lungo la strada comunale Via Campi - I tratto (dall'incrocio con la S.P. n. 2, km 7+000 circa, all'incrocio con la la S.P. n. 175, km 0+70",
+    "num_pub": "657",
+    "tipo": "ORDINANZA SINDACALE",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "35",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "cfb58e50bf0fb26ba5f12acbae78779d027a69be90fdda5f653f302302598ece",
+    "revision_fingerprint": "cfb58e50bf0fb26ba5f12acbae78779d027a69be90fdda5f653f302302598ece",
+    "revision_snapshot": {
+      "date": "03-12-2026",
+      "date_end": "01-02-2027",
+      "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+      "act_number": "35",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "4598bc0b3ddc7a7bba331087de3ac2985cdb3e69aa1d99a797c1944e17227421"
+      ],
+      "attachment_name_hashes": [
+        "8f9c83e4a892993a"
+      ]
+    },
+    "revision": 1
   }
 }
