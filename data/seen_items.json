@@ -13062,14 +13062,34 @@
     "identity_version": 2,
     "primary_id": "v2:a410ac1495991d424e3f9f38",
     "legacy_ids": [
-      "3782365e1e6feca5"
+      "3782365e1e6feca5",
+      "v2:a410ac1495991d424e3f9f38"
     ],
     "title": "Liquidazione Servizio Notifiche Digitali - SEND - periodo luglio 2026",
     "num_pub": "671",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "219",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "b8f6e7919aed105f34371aa5bf3655af340e3ac1f8974da84ebf3f284212e87d",
+    "revision_fingerprint": "b8f6e7919aed105f34371aa5bf3655af340e3ac1f8974da84ebf3f284212e87d",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "219",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "921cf133d59dee8b3d6d84ce075f1fdc2965f0f7a63487c74bf0997193526831"
+      ],
+      "attachment_name_hashes": [
+        "b10cffab4f80bf56"
+      ]
+    },
+    "revision": 1
   },
   "v2:70696281c9ca78d0c31c8853": {
     "notified": false,
