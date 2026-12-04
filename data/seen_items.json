@@ -12067,5 +12067,44 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T08:36:18Z"
+  },
+  "v2:71789427f5ad4991a9f38dd3": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "03-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:71789427f5ad4991a9f38dd3",
+    "legacy_ids": [
+      "d838e9ff34059630",
+      "v2:71789427f5ad4991a9f38dd3"
+    ],
+    "title": "POSTA CERTIFICATA: Generico - Protocollo In uscita: 0064057/2026 - SUA_Comune di Roccabascerana_Fornitura di arredi didattici e innovativi per fascia di età 0-6 anni, nei comuni di Roccabascerana, Sant?Angelo a Scala, Cervinara e Pietrastornina_CIG:",
+    "num_pub": "658",
+    "tipo": "RENDE NOTO",
+    "sender": "PROVINCIA DI AVELLINO (SUA)",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "716b9ad8ddfcf944cc1f449ebdb81444cf917fd3f31e7d2a1eaf9a11a09de9d2",
+    "revision_fingerprint": "716b9ad8ddfcf944cc1f449ebdb81444cf917fd3f31e7d2a1eaf9a11a09de9d2",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "03-01-2027",
+      "sender": "PROVINCIA DI AVELLINO (SUA)",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 2,
+      "attachment_sha256": [
+        "66b161abcc082b598171aa3d0e46d6a64b6551b7a0a10ab2c7d9b35e7b175f2f",
+        "9bdfc2cb75f7b7bd35c78caf67bd07fe473a348afa51a0bdd04b5a4558f4b3b0"
+      ],
+      "attachment_name_hashes": [
+        "44076d1954c2a429",
+        "db41f81c249d0ff5"
+      ]
+    },
+    "revision": 1
   }
 }
