@@ -12846,14 +12846,34 @@
     "identity_version": 2,
     "primary_id": "v2:d8345c9d131c8bae8984e9d9",
     "legacy_ids": [
-      "1de83cff216672e9"
+      "1de83cff216672e9",
+      "v2:d8345c9d131c8bae8984e9d9"
     ],
     "title": "Associazione Italiana dei Comuni, delle Province, delle Regioni e delle altre autonomie locali, sezione italiana del Consiglio dei Comuni e delle Regioni d'Europa (AICCRE), Liquidazione quota associativa  anno 2025",
     "num_pub": "677",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "244",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "d767d96340ca47b90a17dd589caa0a2a5836e98d2c750ddadb10096ef46bb961",
+    "revision_fingerprint": "d767d96340ca47b90a17dd589caa0a2a5836e98d2c750ddadb10096ef46bb961",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "244",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "247f3f5357606859e1b986b0d2a083ddd259180ff4712a533863f5f24bb8946a"
+      ],
+      "attachment_name_hashes": [
+        "a93dd24e9e6b90a3"
+      ]
+    },
+    "revision": 1
   },
   "v2:5a5f70d91c70531ac2008833": {
     "notified": false,
