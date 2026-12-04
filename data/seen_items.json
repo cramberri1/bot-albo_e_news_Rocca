@@ -12954,14 +12954,34 @@
     "identity_version": 2,
     "primary_id": "v2:6af944c72ba1aaba60b9daeb",
     "legacy_ids": [
-      "3962773be4a71d15"
+      "3962773be4a71d15",
+      "v2:6af944c72ba1aaba60b9daeb"
     ],
     "title": "Liquidazione allo studio notarile del Notaio Sandra Sabatelli per cessione particelle intestate al Comune di Roccabascerana C/O Ditta Galasso Elisabetta, per l'area di accesso alla guglia rocciosa e area pertinenziale in località Roccabascerana Capoluogo.",
     "num_pub": "674",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "223",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "634411998a87300c184137306fe213503c17b66d2c61dc4bb22df26cea13a19c",
+    "revision_fingerprint": "634411998a87300c184137306fe213503c17b66d2c61dc4bb22df26cea13a19c",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "223",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "ce0c9eacd06a93dcdb28af454453fa2764ef2fdbef2e7b05c4a9be6d8c71e338"
+      ],
+      "attachment_name_hashes": [
+        "88ea57af5e6eb8ba"
+      ]
+    },
+    "revision": 1
   },
   "v2:f8edfc5aec9d0fd6b56ba79c": {
     "notified": false,
