@@ -12882,14 +12882,34 @@
     "identity_version": 2,
     "primary_id": "v2:5a5f70d91c70531ac2008833",
     "legacy_ids": [
-      "2eea9707572de2cf"
+      "2eea9707572de2cf",
+      "v2:5a5f70d91c70531ac2008833"
     ],
     "title": "Liquidazione a favore della società Consulservice per l'espletamento del servizio di telefonia ed internet nelle scuole e centro arte e cultura",
     "num_pub": "676",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "232",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "aa49c9fd4a6d21a9f59fc0b017025c30e503e5663bd65dc13dae8c3630134469",
+    "revision_fingerprint": "aa49c9fd4a6d21a9f59fc0b017025c30e503e5663bd65dc13dae8c3630134469",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "232",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "c3c343f42993d3308312fc6f9b54417e93d029480d38dc204cf668d9b103f71b"
+      ],
+      "attachment_name_hashes": [
+        "b6cebbe3e2c59434"
+      ]
+    },
+    "revision": 1
   },
   "v2:bcf25637ef76e83a82aa34df": {
     "notified": false,
