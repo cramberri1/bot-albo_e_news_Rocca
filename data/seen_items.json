@@ -12513,5 +12513,314 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T13:26:02Z"
+  },
+  "v2:6c080f85430b82ddb8b3f185": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6c080f85430b82ddb8b3f185",
+    "legacy_ids": [
+      "1de25f73fa949563",
+      "v2:6c080f85430b82ddb8b3f185"
+    ],
+    "title": "Liquidazione a favore della società Consulservice per l'espletamento del servizio di telefonia ed internet nelle scuole e centro arte e cultura",
+    "num_pub": "686",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "263",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "b6bbfc877641e473bc1fb87040d7585848dbcca4751e54b011b0aa96ff09bfa9",
+    "revision_fingerprint": "b6bbfc877641e473bc1fb87040d7585848dbcca4751e54b011b0aa96ff09bfa9",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "263",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "2ce4f1d4def36c5bec1bb823fa1178f00569872cfbffcf84e3a8a73ba5f3f375"
+      ],
+      "attachment_name_hashes": [
+        "eba956031869b165"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:401f797bdd0cf20f4fc0942d": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:401f797bdd0cf20f4fc0942d",
+    "legacy_ids": [
+      "e314f9d8057cede0"
+    ],
+    "title": "Liquidazione Servizio Notifiche Digitali - SEND - periodo agosto/settembre 2026",
+    "num_pub": "685",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "262",
+    "register_number": ""
+  },
+  "v2:97f32a8143f354777de67eb5": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:97f32a8143f354777de67eb5",
+    "legacy_ids": [
+      "451193a85d23502c"
+    ],
+    "title": "Certificato SSL  e canone 2026 per apparecchio marcatempo - Liquidazione della spesa",
+    "num_pub": "684",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "258",
+    "register_number": ""
+  },
+  "v2:e57186f0e7cac47f5b532786": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:e57186f0e7cac47f5b532786",
+    "legacy_ids": [
+      "5f235a9ba4bf6c6c"
+    ],
+    "title": "Liquidazione di spesa - servizi di piccola manutenzione ordinaria",
+    "num_pub": "683",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "256",
+    "register_number": ""
+  },
+  "v2:f3540c1d1f9c6d4087fcff99": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:f3540c1d1f9c6d4087fcff99",
+    "legacy_ids": [
+      "b605ba18259a26ba"
+    ],
+    "title": "Liquidazione quota associativa anno 2026 a favore dell'Associazione Nazionale Città del Vino",
+    "num_pub": "682",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "255",
+    "register_number": ""
+  },
+  "v2:aa647e1ff9db115607120e4f": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:aa647e1ff9db115607120e4f",
+    "legacy_ids": [
+      "260af5a71522ddf0"
+    ],
+    "title": "Servizi di supporto all'ufficio tributi, assistenza legale giudizi dinanzi alla Corte di Giustizia Tributaria e assistenza alla redazione del PEF - Liquidazione",
+    "num_pub": "681",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "252",
+    "register_number": ""
+  },
+  "v2:2d7d6f31605c08cf4f416fc0": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:2d7d6f31605c08cf4f416fc0",
+    "legacy_ids": [
+      "d9033468006b7aaf"
+    ],
+    "title": "Liquidazione del servizio di trasporto scolastico alunni disabili alla \"Sellitto Turismo srl\" - settembre/ottobre 2026",
+    "num_pub": "680",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "250",
+    "register_number": ""
+  },
+  "v2:0b107c6871a6913adb71e938": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:0b107c6871a6913adb71e938",
+    "legacy_ids": [
+      "9b8281afe2e21eee"
+    ],
+    "title": "Liquidazione del servizio di trasporto alunni alla Sellitto Turismo srl - settembre/ottobre 2026.",
+    "num_pub": "679",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "248",
+    "register_number": ""
+  },
+  "v2:500a347d13fb40db1849e195": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:500a347d13fb40db1849e195",
+    "legacy_ids": [
+      "030f8d289f27cce0"
+    ],
+    "title": "Collocamento presso idonea comunità di quattro minori con madre, su disposizione del tribunale dei Minori di Napoli - Liquidazione",
+    "num_pub": "678",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "247",
+    "register_number": ""
+  },
+  "v2:d8345c9d131c8bae8984e9d9": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:d8345c9d131c8bae8984e9d9",
+    "legacy_ids": [
+      "1de83cff216672e9"
+    ],
+    "title": "Associazione Italiana dei Comuni, delle Province, delle Regioni e delle altre autonomie locali, sezione italiana del Consiglio dei Comuni e delle Regioni d'Europa (AICCRE), Liquidazione quota associativa  anno 2025",
+    "num_pub": "677",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "244",
+    "register_number": ""
+  },
+  "v2:5a5f70d91c70531ac2008833": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:5a5f70d91c70531ac2008833",
+    "legacy_ids": [
+      "2eea9707572de2cf"
+    ],
+    "title": "Liquidazione a favore della società Consulservice per l'espletamento del servizio di telefonia ed internet nelle scuole e centro arte e cultura",
+    "num_pub": "676",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "232",
+    "register_number": ""
+  },
+  "v2:bcf25637ef76e83a82aa34df": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:bcf25637ef76e83a82aa34df",
+    "legacy_ids": [
+      "028bdc9f2dd5607e"
+    ],
+    "title": "Liquidazione a favore della società Consulservice srl per servizio telefonia e connessione dati con fibra per sede Comunale - ottobre 2026",
+    "num_pub": "675",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "231",
+    "register_number": ""
+  },
+  "v2:6af944c72ba1aaba60b9daeb": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6af944c72ba1aaba60b9daeb",
+    "legacy_ids": [
+      "3962773be4a71d15"
+    ],
+    "title": "Liquidazione allo studio notarile del Notaio Sandra Sabatelli per cessione particelle intestate al Comune di Roccabascerana C/O Ditta Galasso Elisabetta, per l'area di accesso alla guglia rocciosa e area pertinenziale in località Roccabascerana Capoluogo.",
+    "num_pub": "674",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "223",
+    "register_number": ""
+  },
+  "v2:f8edfc5aec9d0fd6b56ba79c": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:f8edfc5aec9d0fd6b56ba79c",
+    "legacy_ids": [
+      "bb941d257611bda0"
+    ],
+    "title": "Liquidazione a favore della società Consulservice per l'espletamento del servizio di telefonia ed internet nelle scuole e centro arte e cultura",
+    "num_pub": "673",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "222",
+    "register_number": ""
+  },
+  "v2:a0ed95a3709f7def2caf6bb1": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:a0ed95a3709f7def2caf6bb1",
+    "legacy_ids": [
+      "2ca5b5a9cc55b633"
+    ],
+    "title": "Liquidazione a favore della società Consulservice srl per servizio telefonia e connessione dati con fibra per sede Comunale - luglio/agosto 2026",
+    "num_pub": "672",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "221",
+    "register_number": ""
+  },
+  "v2:a410ac1495991d424e3f9f38": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:a410ac1495991d424e3f9f38",
+    "legacy_ids": [
+      "3782365e1e6feca5"
+    ],
+    "title": "Liquidazione Servizio Notifiche Digitali - SEND - periodo luglio 2026",
+    "num_pub": "671",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "219",
+    "register_number": ""
+  },
+  "v2:70696281c9ca78d0c31c8853": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:70696281c9ca78d0c31c8853",
+    "legacy_ids": [
+      "61768c16bba27a97"
+    ],
+    "title": "Liquidazione Servizio Notifiche Digitali - SEND - Periodo giugno 2026",
+    "num_pub": "670",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "191",
+    "register_number": ""
   }
 }
