@@ -12630,14 +12630,34 @@
     "identity_version": 2,
     "primary_id": "v2:e57186f0e7cac47f5b532786",
     "legacy_ids": [
-      "5f235a9ba4bf6c6c"
+      "5f235a9ba4bf6c6c",
+      "v2:e57186f0e7cac47f5b532786"
     ],
     "title": "Liquidazione di spesa - servizi di piccola manutenzione ordinaria",
     "num_pub": "683",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "256",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "d5bd3376837e024224157e5231a4b7d38f94d9274624619c49cce561daeae428",
+    "revision_fingerprint": "d5bd3376837e024224157e5231a4b7d38f94d9274624619c49cce561daeae428",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "256",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "dc47a45ec6bae24dbc0705569fee1803978b06f53cc01d23c431c721a0846f58"
+      ],
+      "attachment_name_hashes": [
+        "4b47b73cf43cbadc"
+      ]
+    },
+    "revision": 1
   },
   "v2:f3540c1d1f9c6d4087fcff99": {
     "notified": false,
