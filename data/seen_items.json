@@ -12702,14 +12702,34 @@
     "identity_version": 2,
     "primary_id": "v2:aa647e1ff9db115607120e4f",
     "legacy_ids": [
-      "260af5a71522ddf0"
+      "260af5a71522ddf0",
+      "v2:aa647e1ff9db115607120e4f"
     ],
     "title": "Servizi di supporto all'ufficio tributi, assistenza legale giudizi dinanzi alla Corte di Giustizia Tributaria e assistenza alla redazione del PEF - Liquidazione",
     "num_pub": "681",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "252",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "7d8c9ec0d534bf1a4d17ecce97ca9d5cbc75d1d62f657b34764b3531c43b6983",
+    "revision_fingerprint": "7d8c9ec0d534bf1a4d17ecce97ca9d5cbc75d1d62f657b34764b3531c43b6983",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "252",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "f13c7059f82f8d2d8132fcedeec29d1d94ac3c2f0e6a1b5b9e9e1342a10575a6"
+      ],
+      "attachment_name_hashes": [
+        "d90399b45c5cd60a"
+      ]
+    },
+    "revision": 1
   },
   "v2:2d7d6f31605c08cf4f416fc0": {
     "notified": false,
