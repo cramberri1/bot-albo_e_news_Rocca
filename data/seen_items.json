@@ -12455,9 +12455,7 @@
     "sender": "RESPONSABILE AREA TECNICA E DI VIGILANZA",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "0e64609171324f04485faed8190561b0cb1034cf8919b3a07aa9fadea5ddffde",
+    "delivery_pending": false,
     "revision_fingerprint": "0e64609171324f04485faed8190561b0cb1034cf8919b3a07aa9fadea5ddffde",
     "revision_snapshot": {
       "date": "04-12-2026",
@@ -12473,6 +12471,7 @@
         "c65992bde3eaba1d"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-04T13:09:35Z"
   }
 }
