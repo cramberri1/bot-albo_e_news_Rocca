@@ -12370,13 +12370,37 @@
     "identity_version": 2,
     "primary_id": "v2:1fda3f5f12b47f9e79c92e34",
     "legacy_ids": [
-      "c42fb0699f44ce83"
+      "c42fb0699f44ce83",
+      "v2:1fda3f5f12b47f9e79c92e34"
     ],
     "title": "Approvazione avviso di selezione interna riservata al personale dipendente a tempo indeterminato ai fini dell'attribuzione della progressione economica nelle aree anno 2026.",
     "num_pub": "662",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "92",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "6c4b36d4b309d3f2d19909a041363d092164d495e0bfcf473545536cb6a50ba2",
+    "revision_fingerprint": "6c4b36d4b309d3f2d19909a041363d092164d495e0bfcf473545536cb6a50ba2",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "92",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "694f6ff5983117b1761ba7624de0d77c4581d3b83cd12a8ae741031944a57636",
+        "815e291e32bc579fbcaac889027507f288f8011e1433077f5568dae7f6da19e2",
+        "aaa8cac3d52f95a07f8ec1de30e17a59d728510d58d15cdbb86cf755f4c1f1af"
+      ],
+      "attachment_name_hashes": [
+        "1ea51361aabe35d7",
+        "22236fdef68ec6a6",
+        "8117b49cf10b1fb0"
+      ]
+    },
+    "revision": 1
   }
 }
