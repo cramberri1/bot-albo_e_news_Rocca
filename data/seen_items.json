@@ -12918,14 +12918,34 @@
     "identity_version": 2,
     "primary_id": "v2:bcf25637ef76e83a82aa34df",
     "legacy_ids": [
-      "028bdc9f2dd5607e"
+      "028bdc9f2dd5607e",
+      "v2:bcf25637ef76e83a82aa34df"
     ],
     "title": "Liquidazione a favore della società Consulservice srl per servizio telefonia e connessione dati con fibra per sede Comunale - ottobre 2026",
     "num_pub": "675",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "231",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "b1cf928c5c36fc7748aa411750bed296484112075666d1c64e58a75a21b67f58",
+    "revision_fingerprint": "b1cf928c5c36fc7748aa411750bed296484112075666d1c64e58a75a21b67f58",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "231",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "ee9d0ad79a08aaf5a46fa84e84e3d9c631e61275235a4eedb82576dcdb4c2a34"
+      ],
+      "attachment_name_hashes": [
+        "e7bdc6083e54d54b"
+      ]
+    },
+    "revision": 1
   },
   "v2:6af944c72ba1aaba60b9daeb": {
     "notified": false,
