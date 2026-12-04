@@ -12105,5 +12105,59 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T09:24:22Z"
+  },
+  "v2:d1a1cdff1c884088da022c20": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:d1a1cdff1c884088da022c20",
+    "legacy_ids": [
+      "65224b3d2fd3979e",
+      "v2:d1a1cdff1c884088da022c20"
+    ],
+    "title": "Conferma aliquote e tariffe anno 2027. Bilancio di previsione 2027-2029",
+    "num_pub": "660",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "76",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "1979c9b1bdefc6007da78175003293b31cc057bceea8e7f20c104320e8ee7b19",
+    "revision_fingerprint": "1979c9b1bdefc6007da78175003293b31cc057bceea8e7f20c104320e8ee7b19",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "76",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "edd946d3e61ec36c016f06961996f15d9db3c29e9ffe00315f5b47abf9f32103"
+      ],
+      "attachment_name_hashes": [
+        "dbf245c9c8a522fd"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:d06fd09b1990ecf68ea73e70": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:d06fd09b1990ecf68ea73e70",
+    "legacy_ids": [
+      "72be883fee23ccde"
+    ],
+    "title": "Adozione del programma triennale dei lavori pubblici 2027/2029, dell'elenco annuale dei lavori per anno 2027 e del programma triennale di beni e servizi 2027/2029 (art. 37, commi 1, 2, 3, del D.Lgs. n. 36/2023)",
+    "num_pub": "659",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "75",
+    "register_number": ""
   }
 }
