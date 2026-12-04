@@ -12401,5 +12401,59 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T12:51:27Z"
+  },
+  "v2:6b60c4fb7af0d7a9a8abd494": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6b60c4fb7af0d7a9a8abd494",
+    "legacy_ids": [
+      "eaf3d076cebcf4db",
+      "v2:6b60c4fb7af0d7a9a8abd494"
+    ],
+    "title": "AVVISO DI SELEZIONE INTERNA PER PROGRESSIONE VERTICALE DALL'AREA DEGLI OPERATORI ESPERTI ALL'AREA DEGLI ISTRUTTORI",
+    "num_pub": "668",
+    "tipo": "AVVISO",
+    "sender": "RESPONSABILE SETTORE AMMINISTRATIVO ED ECONOMICO FINANZIARIO",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "bb77edfb2970fb2ffa1df9098c4470f0725c8fb137e09546dcbfbce792e1bce0",
+    "revision_fingerprint": "bb77edfb2970fb2ffa1df9098c4470f0725c8fb137e09546dcbfbce792e1bce0",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "RESPONSABILE SETTORE AMMINISTRATIVO ED ECONOMICO FINANZIARIO",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "7ea449c62739a1d4fdfe64e6193c7977c54d887b6d48b1a5822a7d000e56a503"
+      ],
+      "attachment_name_hashes": [
+        "cdc34e8b46c43d80"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:00747813c693bdc50ffe6794": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:00747813c693bdc50ffe6794",
+    "legacy_ids": [
+      "993dbe2ad90daa30"
+    ],
+    "title": "AVVISO DI SELEZIONE PER LE PROGRESSIONI ECONOMICHE NELLE AREE - ANNO 2026",
+    "num_pub": "667",
+    "tipo": "RENDE NOTO",
+    "sender": "RESPONSABILE AREA TECNICA E DI VIGILANZA",
+    "act_number": "",
+    "register_number": ""
   }
 }
