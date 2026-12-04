@@ -12217,5 +12217,110 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T11:47:53Z"
+  },
+  "v2:bdfcfc34ad0e5e21ee41be44": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:bdfcfc34ad0e5e21ee41be44",
+    "legacy_ids": [
+      "2c54574d797c354c",
+      "v2:bdfcfc34ad0e5e21ee41be44"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di raccolta differenziata e trasporto a smaltimento di RR.SS.UU. e assimilati ed altri servizi di igiene urbana e gestione del centro di raccolta comunale nel comune di Roccabascerana\" - Ditta: S.O.G.E.S.I. s.r.l. - Periodo Ottobre 2026",
+    "num_pub": "666",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "86",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "c0ba50b5d60cf427042e2bbbe5ebc09a2a2e05ec966d4ce11fe539fe44833206",
+    "revision_fingerprint": "c0ba50b5d60cf427042e2bbbe5ebc09a2a2e05ec966d4ce11fe539fe44833206",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "86",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "59ad85448a28f83ae2ab4e4dc9e40a762f1b70fd183911664dc6c2b275f2d123"
+      ],
+      "attachment_name_hashes": [
+        "4a5ae898fae9c333"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:1bf275757aa7cb5473bcc92e": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:1bf275757aa7cb5473bcc92e",
+    "legacy_ids": [
+      "0cb88cefa70d4182"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di manutenzione ordinaria, straordinaria e servizi connessi per la gestione degli impianti di illuminazione pubblica del Comune di Roccabascerana\" - Ditta: SERPITEL S.A.S. - Secondo intervento di manutenzione straordinaria 2025.",
+    "num_pub": "665",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "85",
+    "register_number": ""
+  },
+  "v2:717e41d3bead1dc426398608": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:717e41d3bead1dc426398608",
+    "legacy_ids": [
+      "8b45b6071a45678e"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Verifica e ricarica semestrale degli estintori siti negli edifici pubblici e nei plessi scolastici e verifica semestrale dei naspo presenti nel plesso scolastico Don Peppe Diana - M. Imbriani\" - Ditta: MCS s.r.l - Periodo II semestre 2026",
+    "num_pub": "664",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "84",
+    "register_number": ""
+  },
+  "v2:d003017ea03e543dfa6bd347": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:d003017ea03e543dfa6bd347",
+    "legacy_ids": [
+      "8019c937458c1058"
+    ],
+    "title": "PROCEDURA CON AFFIDAMENTO DIRETTO ABBONAMENTO ALLA BANCA DATI MULTIMEDIALE \"UFFICIO STUDI.NET\" TIPO BRONZE DI OPEN SOFTWARE MEDIA S.R.L.",
+    "num_pub": "663",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "81",
+    "register_number": ""
+  },
+  "v2:1fda3f5f12b47f9e79c92e34": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:1fda3f5f12b47f9e79c92e34",
+    "legacy_ids": [
+      "c42fb0699f44ce83"
+    ],
+    "title": "Approvazione avviso di selezione interna riservata al personale dipendente a tempo indeterminato ai fini dell'attribuzione della progressione economica nelle aree anno 2026.",
+    "num_pub": "662",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "92",
+    "register_number": ""
   }
 }
