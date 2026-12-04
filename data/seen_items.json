@@ -12150,13 +12150,37 @@
     "identity_version": 2,
     "primary_id": "v2:d06fd09b1990ecf68ea73e70",
     "legacy_ids": [
-      "72be883fee23ccde"
+      "72be883fee23ccde",
+      "v2:d06fd09b1990ecf68ea73e70"
     ],
     "title": "Adozione del programma triennale dei lavori pubblici 2027/2029, dell'elenco annuale dei lavori per anno 2027 e del programma triennale di beni e servizi 2027/2029 (art. 37, commi 1, 2, 3, del D.Lgs. n. 36/2023)",
     "num_pub": "659",
     "tipo": "DELIBERE DI GIUNTA",
     "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
     "act_number": "75",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "8c0c1c8828b6bd6fc427868e8742b3d4e68f63f95aefe3fea9bd9cb6490a4e28",
+    "revision_fingerprint": "8c0c1c8828b6bd6fc427868e8742b3d4e68f63f95aefe3fea9bd9cb6490a4e28",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "75",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "619ef83723a68589bd188f3b6fccc0c609ef0aa9ce8d3b6cb03474a18775854d",
+        "7b0f59d26d8f0ffa3152616a8b802b8d922ed30ef2eb5a777d0e537d7775e64c",
+        "b99e56dc69c3fc359209a0c702f1ee04fe4272cda71268162f7ad744b0d29527"
+      ],
+      "attachment_name_hashes": [
+        "ccbcbec149935847",
+        "e4af1ef4fa12b0f0",
+        "f012ae0defda2295"
+      ]
+    },
+    "revision": 1
   }
 }
