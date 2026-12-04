@@ -12334,14 +12334,34 @@
     "identity_version": 2,
     "primary_id": "v2:d003017ea03e543dfa6bd347",
     "legacy_ids": [
-      "8019c937458c1058"
+      "8019c937458c1058",
+      "v2:d003017ea03e543dfa6bd347"
     ],
     "title": "PROCEDURA CON AFFIDAMENTO DIRETTO ABBONAMENTO ALLA BANCA DATI MULTIMEDIALE \"UFFICIO STUDI.NET\" TIPO BRONZE DI OPEN SOFTWARE MEDIA S.R.L.",
     "num_pub": "663",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "81",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "139c19c97a001ef4cb371adbf3f680b365efc1cad62dc0f4dffe78b75e06ff63",
+    "revision_fingerprint": "139c19c97a001ef4cb371adbf3f680b365efc1cad62dc0f4dffe78b75e06ff63",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "81",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "e1cc7f665e0636f26f44d3a49afc3007fd95d387b0fc9eba5c826432dc287bac"
+      ],
+      "attachment_name_hashes": [
+        "9a8a899a166ee83d"
+      ]
+    },
+    "revision": 1
   },
   "v2:1fda3f5f12b47f9e79c92e34": {
     "notified": false,
