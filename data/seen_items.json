@@ -12473,5 +12473,46 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T13:09:35Z"
+  },
+  "v2:b0f7f2f396990ac5122a612b": {
+    "notified": false,
+    "date": "04-12-2026",
+    "date_end": "19-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:b0f7f2f396990ac5122a612b",
+    "legacy_ids": [
+      "06dfe38173af24f7",
+      "v2:b0f7f2f396990ac5122a612b"
+    ],
+    "title": "Avviso di selezione interna per progressione verticale dall'area degli operatori esperti all'area degli istruttori - approvazione bando",
+    "num_pub": "669",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "277",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "1b55a29a9660f0e1ad48d9760971245dab68bb84d0b69fda1922264e25646772",
+    "revision_fingerprint": "1b55a29a9660f0e1ad48d9760971245dab68bb84d0b69fda1922264e25646772",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "277",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "067b70642d3702f21b6c477b6da5fed6fa592c9af7b7aee187be91d0114241c5",
+        "7ea449c62739a1d4fdfe64e6193c7977c54d887b6d48b1a5822a7d000e56a503",
+        "c640cfb2c8a177bf5cef995dfa7edaae333d9b374a7abc297826f7abeee27d78"
+      ],
+      "attachment_name_hashes": [
+        "0301bcce1e045b9b",
+        "b2ef01ce6986c3a9",
+        "d320970e1ba51b6e"
+      ]
+    },
+    "revision": 1
   }
 }
