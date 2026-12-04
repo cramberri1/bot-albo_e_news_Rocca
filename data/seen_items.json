@@ -12810,14 +12810,34 @@
     "identity_version": 2,
     "primary_id": "v2:500a347d13fb40db1849e195",
     "legacy_ids": [
-      "030f8d289f27cce0"
+      "030f8d289f27cce0",
+      "v2:500a347d13fb40db1849e195"
     ],
     "title": "Collocamento presso idonea comunità di quattro minori con madre, su disposizione del tribunale dei Minori di Napoli - Liquidazione",
     "num_pub": "678",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "247",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "c2091ef0c09ebf97c9e3bc099ec3b0c886589363e41f2d099350702298ef1068",
+    "revision_fingerprint": "c2091ef0c09ebf97c9e3bc099ec3b0c886589363e41f2d099350702298ef1068",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "247",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "5e1308dc64a7213ad0d5049a927ffb3bbee4d14f17085e9f81ca7bd8c17ecc51"
+      ],
+      "attachment_name_hashes": [
+        "49f2293177104d54"
+      ]
+    },
+    "revision": 1
   },
   "v2:d8345c9d131c8bae8984e9d9": {
     "notified": false,
