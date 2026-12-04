@@ -1095,5 +1095,14 @@
     "description": "Fuori Servizio del 25/11/2026",
     "notified": true,
     "delivery_pending": false
+  },
+  "213": {
+    "title": "Convocazione del Consiglio Comunale",
+    "category": "Avviso",
+    "date": "04-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_213.html",
+    "description": "Presso la sala consiliare del Municipio il 15.12.2026",
+    "notified": false,
+    "delivery_pending": true
   }
 }
