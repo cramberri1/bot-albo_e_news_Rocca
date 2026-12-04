@@ -12446,13 +12446,33 @@
     "identity_version": 2,
     "primary_id": "v2:00747813c693bdc50ffe6794",
     "legacy_ids": [
-      "993dbe2ad90daa30"
+      "993dbe2ad90daa30",
+      "v2:00747813c693bdc50ffe6794"
     ],
     "title": "AVVISO DI SELEZIONE PER LE PROGRESSIONI ECONOMICHE NELLE AREE - ANNO 2026",
     "num_pub": "667",
     "tipo": "RENDE NOTO",
     "sender": "RESPONSABILE AREA TECNICA E DI VIGILANZA",
     "act_number": "",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "0e64609171324f04485faed8190561b0cb1034cf8919b3a07aa9fadea5ddffde",
+    "revision_fingerprint": "0e64609171324f04485faed8190561b0cb1034cf8919b3a07aa9fadea5ddffde",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "RESPONSABILE AREA TECNICA E DI VIGILANZA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "0eca7fc0bb18c1f14341cde7c7c11a5d751ee4856d376d42e9e449201a367d34"
+      ],
+      "attachment_name_hashes": [
+        "c65992bde3eaba1d"
+      ]
+    },
+    "revision": 1
   }
 }
