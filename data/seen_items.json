@@ -12594,14 +12594,34 @@
     "identity_version": 2,
     "primary_id": "v2:97f32a8143f354777de67eb5",
     "legacy_ids": [
-      "451193a85d23502c"
+      "451193a85d23502c",
+      "v2:97f32a8143f354777de67eb5"
     ],
     "title": "Certificato SSL  e canone 2026 per apparecchio marcatempo - Liquidazione della spesa",
     "num_pub": "684",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "258",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "1fb0e3216994d3bbe3b3c6b317f65adf0a7a6e4ee4e15faf351b9c0e9ecf5080",
+    "revision_fingerprint": "1fb0e3216994d3bbe3b3c6b317f65adf0a7a6e4ee4e15faf351b9c0e9ecf5080",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "258",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "7e61b29064feadb9b233f13a8fa565885e6e57b605545beb4bb4684e440ac75a"
+      ],
+      "attachment_name_hashes": [
+        "3be792f75c0166a2"
+      ]
+    },
+    "revision": 1
   },
   "v2:e57186f0e7cac47f5b532786": {
     "notified": false,
