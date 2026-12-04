@@ -12666,14 +12666,34 @@
     "identity_version": 2,
     "primary_id": "v2:f3540c1d1f9c6d4087fcff99",
     "legacy_ids": [
-      "b605ba18259a26ba"
+      "b605ba18259a26ba",
+      "v2:f3540c1d1f9c6d4087fcff99"
     ],
     "title": "Liquidazione quota associativa anno 2026 a favore dell'Associazione Nazionale Città del Vino",
     "num_pub": "682",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "255",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "ff839cd9b30bc8c393e4754bc22416d0168b7e27623818defbf7353f1a03efa6",
+    "revision_fingerprint": "ff839cd9b30bc8c393e4754bc22416d0168b7e27623818defbf7353f1a03efa6",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "255",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "d7be47c2987bcc8beb27c2900219d731bc3acc926f47b43ba366ee5f84373274"
+      ],
+      "attachment_name_hashes": [
+        "494d5e4aee71449c"
+      ]
+    },
+    "revision": 1
   },
   "v2:aa647e1ff9db115607120e4f": {
     "notified": false,
