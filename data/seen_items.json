@@ -12181,5 +12181,21 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-04T10:12:17Z"
+  },
+  "v2:a953332e2f057a072b3fa313": {
+    "notified": false,
+    "identity_version": 2,
+    "primary_id": "v2:a953332e2f057a072b3fa313",
+    "legacy_ids": [
+      "523d0e4bd33261e7"
+    ],
+    "title": "Convocazione del consiglio comunale presso la sala consiliare del municipio.",
+    "num_pub": "661",
+    "tipo": "CONVOCAZIONE CONSIGLIO",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new"
   }
 }
