@@ -12298,14 +12298,34 @@
     "identity_version": 2,
     "primary_id": "v2:717e41d3bead1dc426398608",
     "legacy_ids": [
-      "8b45b6071a45678e"
+      "8b45b6071a45678e",
+      "v2:717e41d3bead1dc426398608"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"Verifica e ricarica semestrale degli estintori siti negli edifici pubblici e nei plessi scolastici e verifica semestrale dei naspo presenti nel plesso scolastico Don Peppe Diana - M. Imbriani\" - Ditta: MCS s.r.l - Periodo II semestre 2026",
     "num_pub": "664",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "84",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "89b3236d59fc54314b31b9bede05b141ed59754f623ed2719969794273069809",
+    "revision_fingerprint": "89b3236d59fc54314b31b9bede05b141ed59754f623ed2719969794273069809",
+    "revision_snapshot": {
+      "date": "04-12-2026",
+      "date_end": "19-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "84",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "32b19084edee2208de231740ac36d9e1662004e2eade68c316fbeea5a845d600"
+      ],
+      "attachment_name_hashes": [
+        "34f6811b0a77ea83"
+      ]
+    },
+    "revision": 1
   },
   "v2:d003017ea03e543dfa6bd347": {
     "notified": false,
