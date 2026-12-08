@@ -13278,13 +13278,33 @@
     "identity_version": 2,
     "primary_id": "v2:0f6e54f5ad88303760b4dd7e",
     "legacy_ids": [
-      "31a0cd1ab5d578cd"
+      "31a0cd1ab5d578cd",
+      "v2:0f6e54f5ad88303760b4dd7e"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di raccolta differenziata e trasporto a smaltimento di RR.SS.UU. e assimilati ed altri servizi di igiene urbana e gestione del centro di raccolta comunale nel comune di Roccabascerana\" - Ditta: S.O.G.E.S.I. s.r.l. - Periodo Novembre 2026",
     "num_pub": "687",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "91",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "de5e5a8757f594ecd3ddce4df480ff7ac87fdf8b97072297b7f09c402a95287d",
+    "revision_fingerprint": "de5e5a8757f594ecd3ddce4df480ff7ac87fdf8b97072297b7f09c402a95287d",
+    "revision_snapshot": {
+      "date": "07-12-2026",
+      "date_end": "22-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "91",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "ff8bfa9cefc37b440f29d6c0c26ce8f56bacd25d6e4344ba8034f9ecefc97a4b"
+      ],
+      "attachment_name_hashes": [
+        "6a05d1280e413a53"
+      ]
+    },
+    "revision": 1
   }
 }
