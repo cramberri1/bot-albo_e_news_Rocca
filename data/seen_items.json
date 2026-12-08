@@ -13170,14 +13170,34 @@
     "identity_version": 2,
     "primary_id": "v2:7d05aed20a3087d6b338abc7",
     "legacy_ids": [
-      "2a31e8d8925f6be1"
+      "2a31e8d8925f6be1",
+      "v2:7d05aed20a3087d6b338abc7"
     ],
     "title": "PR FESR 2021-2027 - Avviso pubblico D.D. n. 566 del 25/11/2024 - Pianificazione di protezione civile su scala provinciale/città metropolitana, intercomunale, comunale\". Beneficiario: Comune di Roccabascerana. CF: 80009710643. Affidamento dei servizi e forniture settore grafica digitale per << aggiornamento del Piano di Protezione Civile >>. Procedura per l'affidamento diretto, ai sensi dell'art. 50, comma 1, lettera b) del D.Lgs 36/2023. Determina a contrarre, affidamento diretto. CUP: G12B25005980002",
     "num_pub": "690",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "95",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "6331ca52a4a0e96af0dbe2215c266d5dd78e71621fec5c75d1dc658089ea1138",
+    "revision_fingerprint": "6331ca52a4a0e96af0dbe2215c266d5dd78e71621fec5c75d1dc658089ea1138",
+    "revision_snapshot": {
+      "date": "07-12-2026",
+      "date_end": "22-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "95",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "8cfc0b9358b6da129e0ab93e5f66acd6225d8e9fb3866afda1409213a0ef7c41"
+      ],
+      "attachment_name_hashes": [
+        "75f577b8ce8704c5"
+      ]
+    },
+    "revision": 1
   },
   "v2:13d4b393aeb6664b64d9a50c": {
     "notified": false,
