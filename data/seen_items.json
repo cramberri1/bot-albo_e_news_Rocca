@@ -13125,5 +13125,110 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-07T12:20:58Z"
+  },
+  "v2:4f3beccb0d3be078ea836f5d": {
+    "notified": false,
+    "date": "07-12-2026",
+    "date_end": "22-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:4f3beccb0d3be078ea836f5d",
+    "legacy_ids": [
+      "4b9cec198fc246f1",
+      "v2:4f3beccb0d3be078ea836f5d"
+    ],
+    "title": "PR FESR 2021-2027 - Avviso pubblico D.D. n. 566 del 25/11/2024 - Pianificazione di protezione civile su scala provinciale/città metropolitana, intercomunale, comunale\". Beneficiario: Comune di Roccabascerana. CF: 80009710643.  Affidamento della fornitura di attrezzature per << aggiornamento del Piano di Protezione Civile >>. Procedura per l'affidamento diretto, ai sensi dell'art. 50, comma 1, lettera b) del D.Lgs 36/2023. Determina a contrarre, affidamento diretto. CUP: G12B25005980002",
+    "num_pub": "691",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "97",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "3a8b2d786601121ea1bf9d2748b42160de2baddabe5400d08c423e4be034f1a4",
+    "revision_fingerprint": "3a8b2d786601121ea1bf9d2748b42160de2baddabe5400d08c423e4be034f1a4",
+    "revision_snapshot": {
+      "date": "07-12-2026",
+      "date_end": "22-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "97",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "c63796b03fe695f8916f4d3be9e9923fa86005d3b9429f4455ff65d330a9cd7c"
+      ],
+      "attachment_name_hashes": [
+        "8ce18d3889c3aaf8"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:7d05aed20a3087d6b338abc7": {
+    "notified": false,
+    "date": "07-12-2026",
+    "date_end": "22-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:7d05aed20a3087d6b338abc7",
+    "legacy_ids": [
+      "2a31e8d8925f6be1"
+    ],
+    "title": "PR FESR 2021-2027 - Avviso pubblico D.D. n. 566 del 25/11/2024 - Pianificazione di protezione civile su scala provinciale/città metropolitana, intercomunale, comunale\". Beneficiario: Comune di Roccabascerana. CF: 80009710643. Affidamento dei servizi e forniture settore grafica digitale per << aggiornamento del Piano di Protezione Civile >>. Procedura per l'affidamento diretto, ai sensi dell'art. 50, comma 1, lettera b) del D.Lgs 36/2023. Determina a contrarre, affidamento diretto. CUP: G12B25005980002",
+    "num_pub": "690",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "95",
+    "register_number": ""
+  },
+  "v2:13d4b393aeb6664b64d9a50c": {
+    "notified": false,
+    "date": "07-12-2026",
+    "date_end": "22-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:13d4b393aeb6664b64d9a50c",
+    "legacy_ids": [
+      "037112a0e6fdc365"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di manutenzione ordinaria, straordinaria e servizi connessi per la gestione degli impianti di illuminazione pubblica del Comune di Roccabascerana\" - Ditta: SERPITEL S.A.S. - Interventi di manutenzione straordinaria 2026.",
+    "num_pub": "689",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "94",
+    "register_number": ""
+  },
+  "v2:6b0dd99bfd27df07e693ee82": {
+    "notified": false,
+    "date": "07-12-2026",
+    "date_end": "22-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6b0dd99bfd27df07e693ee82",
+    "legacy_ids": [
+      "2b0533aa4159b045"
+    ],
+    "title": "Approvvigionamento carburante automezzi ed attrezzature comunali. Adesione << convenzione CONSIP - Accordo Quadro \"AQFC3_Q8 - Fuel Card 3\", per la fornitura di carburante per autotrazione mediante Fuel Card >>, stipulata con Kuwait Petroleum Italia S.p.A. Liquidazione di spesa preventivamente impegnata - Periodo Novembre 2026",
+    "num_pub": "688",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "93",
+    "register_number": ""
+  },
+  "v2:0f6e54f5ad88303760b4dd7e": {
+    "notified": false,
+    "date": "07-12-2026",
+    "date_end": "22-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:0f6e54f5ad88303760b4dd7e",
+    "legacy_ids": [
+      "31a0cd1ab5d578cd"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di raccolta differenziata e trasporto a smaltimento di RR.SS.UU. e assimilati ed altri servizi di igiene urbana e gestione del centro di raccolta comunale nel comune di Roccabascerana\" - Ditta: S.O.G.E.S.I. s.r.l. - Periodo Novembre 2026",
+    "num_pub": "687",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "91",
+    "register_number": ""
   }
 }
