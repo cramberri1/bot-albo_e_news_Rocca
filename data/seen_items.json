@@ -13242,14 +13242,34 @@
     "identity_version": 2,
     "primary_id": "v2:6b0dd99bfd27df07e693ee82",
     "legacy_ids": [
-      "2b0533aa4159b045"
+      "2b0533aa4159b045",
+      "v2:6b0dd99bfd27df07e693ee82"
     ],
     "title": "Approvvigionamento carburante automezzi ed attrezzature comunali. Adesione << convenzione CONSIP - Accordo Quadro \"AQFC3_Q8 - Fuel Card 3\", per la fornitura di carburante per autotrazione mediante Fuel Card >>, stipulata con Kuwait Petroleum Italia S.p.A. Liquidazione di spesa preventivamente impegnata - Periodo Novembre 2026",
     "num_pub": "688",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "93",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "9441eb2828be3da106f4a428918d015747d727738497205cd4e6f283f23a541b",
+    "revision_fingerprint": "9441eb2828be3da106f4a428918d015747d727738497205cd4e6f283f23a541b",
+    "revision_snapshot": {
+      "date": "07-12-2026",
+      "date_end": "22-12-2026",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "93",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "d245f579f200bf8dbfc0d7185822c0b35f7899c4d7ca43126b85b9e751981745"
+      ],
+      "attachment_name_hashes": [
+        "9593aae99b810a6a"
+      ]
+    },
+    "revision": 1
   },
   "v2:0f6e54f5ad88303760b4dd7e": {
     "notified": false,
