@@ -13305,5 +13305,48 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-09T10:16:52Z"
+  },
+  "v2:4f0745b79a4aa9009fd8f18b": {
+    "notified": false,
+    "date": "09-12-2026",
+    "date_end": "24-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:4f0745b79a4aa9009fd8f18b",
+    "legacy_ids": [
+      "836f0f4f9d975bdb",
+      "v2:4f0745b79a4aa9009fd8f18b"
+    ],
+    "title": "Welfare integrativo - Anno 2026: presentazione delle istanze di rimborso",
+    "num_pub": "692",
+    "tipo": "RENDE NOTO",
+    "sender": "RESPONSABILE AREA AMMINISTRATIVA FINANZIARIA",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "6ba7c027c2d3306324ef470c0d233719b58f00f854dc4a1d65ac41aefd240cd3",
+    "revision_fingerprint": "6ba7c027c2d3306324ef470c0d233719b58f00f854dc4a1d65ac41aefd240cd3",
+    "revision_snapshot": {
+      "date": "09-12-2026",
+      "date_end": "24-12-2026",
+      "sender": "RESPONSABILE AREA AMMINISTRATIVA FINANZIARIA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 4,
+      "attachment_sha256": [
+        "26a6e524e8752ad926c8f224e48a7dd53ce8257ecfadb94a3ab125d764dd6a3d",
+        "41870505e6fb8fbee35576fe3c607ce2e9c6c1bb6f3a00ca7405f0bd0fc27c96",
+        "8c75f836b0cfbdae2e0c24f9789ae70004b4fb69e40a30d14d519d0f4c6da211",
+        "f32cb87b50339badd5fd0a30519cae327b6e0f9e791d2dcee19152888989f83d"
+      ],
+      "attachment_name_hashes": [
+        "06625400ae9388db",
+        "22d8ed468e50da87",
+        "ada208634c4fc26e",
+        "e26632b213f66ed8"
+      ]
+    },
+    "revision": 1
   }
 }
