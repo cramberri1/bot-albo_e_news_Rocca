@@ -13323,9 +13323,7 @@
     "sender": "RESPONSABILE AREA AMMINISTRATIVA FINANZIARIA",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "6ba7c027c2d3306324ef470c0d233719b58f00f854dc4a1d65ac41aefd240cd3",
+    "delivery_pending": false,
     "revision_fingerprint": "6ba7c027c2d3306324ef470c0d233719b58f00f854dc4a1d65ac41aefd240cd3",
     "revision_snapshot": {
       "date": "09-12-2026",
@@ -13347,6 +13345,7 @@
         "e26632b213f66ed8"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-10T09:34:25Z"
   }
 }
