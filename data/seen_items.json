@@ -13347,5 +13347,63 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-10T13:49:19Z"
+  },
+  "v2:1a0773d4dd9e9c0b88eca904": {
+    "notified": false,
+    "date": "10-12-2026",
+    "date_end": "25-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:1a0773d4dd9e9c0b88eca904",
+    "legacy_ids": [
+      "468a5b0240b70d11",
+      "v2:1a0773d4dd9e9c0b88eca904"
+    ],
+    "title": "Adozione documento unico di programmazione semplificato 2027-2029",
+    "num_pub": "694",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "78",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "78b62a6649347443b23d426c89a39584cf715d5731f47c36b01fa6ce5fa5fb51",
+    "revision_fingerprint": "78b62a6649347443b23d426c89a39584cf715d5731f47c36b01fa6ce5fa5fb51",
+    "revision_snapshot": {
+      "date": "10-12-2026",
+      "date_end": "25-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "78",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "6605c1b0f0ea7f62b751a2df384917b4edeffaeff9886e26bc7dd159d0b9a078",
+        "affd7a18e65e969702163fc106978ed17f1cc2256e0a4250a9b20b6fc87ed35f",
+        "ea405ef6c031449788a52aff29ff418f55c8921326b9016f31ba2e7b89c021b0"
+      ],
+      "attachment_name_hashes": [
+        "03f159d1f3a4118d",
+        "0e41245eb1f2d95e",
+        "162f98ee2854b20f"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:26be1424e3a517ab94404dff": {
+    "notified": false,
+    "date": "10-12-2026",
+    "date_end": "25-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:26be1424e3a517ab94404dff",
+    "legacy_ids": [
+      "9c7f84146633efb7"
+    ],
+    "title": "Tredicesima edizione progetti area tematica socio-sanitaria. Selezione beneficiari di vouchers farmaceutici",
+    "num_pub": "693",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "77",
+    "register_number": ""
   }
 }
