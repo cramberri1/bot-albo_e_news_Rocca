@@ -13396,13 +13396,33 @@
     "identity_version": 2,
     "primary_id": "v2:26be1424e3a517ab94404dff",
     "legacy_ids": [
-      "9c7f84146633efb7"
+      "9c7f84146633efb7",
+      "v2:26be1424e3a517ab94404dff"
     ],
     "title": "Tredicesima edizione progetti area tematica socio-sanitaria. Selezione beneficiari di vouchers farmaceutici",
     "num_pub": "693",
     "tipo": "DELIBERE DI GIUNTA",
     "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
     "act_number": "77",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "8b9fb46f948204b69c7c076bdd0e4a251a18413871994166f4894df6bcbe72e2",
+    "revision_fingerprint": "8b9fb46f948204b69c7c076bdd0e4a251a18413871994166f4894df6bcbe72e2",
+    "revision_snapshot": {
+      "date": "10-12-2026",
+      "date_end": "25-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "77",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "d059b71775e0f3e811ae78a9dc4a3fb2f801c34ea44bc410711fb2811685cf50"
+      ],
+      "attachment_name_hashes": [
+        "4d6a1bf6fc7c01a7"
+      ]
+    },
+    "revision": 1
   }
 }
