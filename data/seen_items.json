@@ -13365,9 +13365,7 @@
     "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
     "act_number": "78",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "78b62a6649347443b23d426c89a39584cf715d5731f47c36b01fa6ce5fa5fb51",
+    "delivery_pending": false,
     "revision_fingerprint": "78b62a6649347443b23d426c89a39584cf715d5731f47c36b01fa6ce5fa5fb51",
     "revision_snapshot": {
       "date": "10-12-2026",
@@ -13387,7 +13385,8 @@
         "162f98ee2854b20f"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-11T06:00:00Z"
   },
   "v2:26be1424e3a517ab94404dff": {
     "notified": false,
