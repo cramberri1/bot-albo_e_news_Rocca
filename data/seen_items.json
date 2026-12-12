@@ -13540,13 +13540,33 @@
     "identity_version": 2,
     "primary_id": "v2:94fd7a6a006ab9ae9d62d4e8",
     "legacy_ids": [
-      "0c2222d8c0622d24"
+      "0c2222d8c0622d24",
+      "v2:94fd7a6a006ab9ae9d62d4e8"
     ],
     "title": "RIVERSAMENTO/RIMBORSO PER SOMME ERRONEAMENTE VERSATE PER IMU AL COMUNE DI ROCCABASCERANA",
     "num_pub": "695",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "259",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "d5f9de55fd45d4b282e6e3a5b7f13270c6d221972ef434005052f968214162ed",
+    "revision_fingerprint": "d5f9de55fd45d4b282e6e3a5b7f13270c6d221972ef434005052f968214162ed",
+    "revision_snapshot": {
+      "date": "11-12-2026",
+      "date_end": "26-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "259",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "79bed56bb6dfff390ad8fd737a1bbb26b833d6f65a3c6d049b9e0c2833cc05ab"
+      ],
+      "attachment_name_hashes": [
+        "80a4fd263a4812fc"
+      ]
+    },
+    "revision": 1
   }
 }
