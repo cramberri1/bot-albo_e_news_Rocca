@@ -13441,9 +13441,7 @@
     "sender": "VICESINDACO FUCCI ALBINO",
     "act_number": "36",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "0d2962b463c4c75987922f8dfca95090a351534b0ee2da38c60a55cc3a01cc69",
+    "delivery_pending": false,
     "revision_fingerprint": "0d2962b463c4c75987922f8dfca95090a351534b0ee2da38c60a55cc3a01cc69",
     "revision_snapshot": {
       "date": "11-12-2026",
@@ -13459,7 +13457,8 @@
         "e7749eae1da90a2d"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-12T11:04:07Z"
   },
   "v2:58142c0d80055df7228404eb": {
     "notified": false,
