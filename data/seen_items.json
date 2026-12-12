@@ -13468,14 +13468,34 @@
     "identity_version": 2,
     "primary_id": "v2:58142c0d80055df7228404eb",
     "legacy_ids": [
-      "239e9a2873a92d2b"
+      "239e9a2873a92d2b",
+      "v2:58142c0d80055df7228404eb"
     ],
     "title": "Deposito atti nella casa del comune",
     "num_pub": "697",
     "tipo": "AVVISI DI DEPOSITO",
     "sender": "STAZIONE CARABINIERI ROCCABASCERANA",
     "act_number": "",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "4ad396ab5e7e4120fa4d48a1c2d61e2369d9c857cf6d34e4f3b267e22212f8f2",
+    "revision_fingerprint": "4ad396ab5e7e4120fa4d48a1c2d61e2369d9c857cf6d34e4f3b267e22212f8f2",
+    "revision_snapshot": {
+      "date": "11-12-2026",
+      "date_end": "31-12-2026",
+      "sender": "STAZIONE CARABINIERI ROCCABASCERANA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "7986f6263143ae6c7b121e3e47cb585adab6f0cdebe6f5d20654e7a00d1dec3a"
+      ],
+      "attachment_name_hashes": [
+        "abd71cd815b92c90"
+      ]
+    },
+    "revision": 1
   },
   "v2:61b3ae48c43c6b33baf0f573": {
     "notified": false,
