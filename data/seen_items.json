@@ -13504,14 +13504,34 @@
     "identity_version": 2,
     "primary_id": "v2:61b3ae48c43c6b33baf0f573",
     "legacy_ids": [
-      "caf0e759006ebec9"
+      "caf0e759006ebec9",
+      "v2:61b3ae48c43c6b33baf0f573"
     ],
     "title": "Fondo politiche della famiglia attività socio-educative a favore dei minori - Liquidazione APS Pro Loco Roccabascerana.",
     "num_pub": "696",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "280",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "cb7e6723e2ffecdef023271c5d95871a40568da80cd0cae42d72300c22bb727b",
+    "revision_fingerprint": "cb7e6723e2ffecdef023271c5d95871a40568da80cd0cae42d72300c22bb727b",
+    "revision_snapshot": {
+      "date": "11-12-2026",
+      "date_end": "26-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "280",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "ca70c8e457992b07fa812c68c463f8f19b58718d89205cf85af73d723a2aa3e2"
+      ],
+      "attachment_name_hashes": [
+        "6edd2fc2320898a4"
+      ]
+    },
+    "revision": 1
   },
   "v2:94fd7a6a006ab9ae9d62d4e8": {
     "notified": false,
