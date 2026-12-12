@@ -13533,7 +13533,7 @@
     "last_revision_check_at": "2026-12-12T11:04:07Z"
   },
   "v2:94fd7a6a006ab9ae9d62d4e8": {
-    "notified": false,
+    "notified": true,
     "date": "11-12-2026",
     "date_end": "26-12-2026",
     "expired": false,
