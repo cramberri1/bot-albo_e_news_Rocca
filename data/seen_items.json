@@ -13423,5 +13423,93 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-11T08:08:26Z"
+  },
+  "v2:3de6e70ded334f0e03146508": {
+    "notified": false,
+    "date": "11-12-2026",
+    "date_end": "26-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:3de6e70ded334f0e03146508",
+    "legacy_ids": [
+      "ad5afd84aa36ea5e",
+      "v2:3de6e70ded334f0e03146508"
+    ],
+    "title": "Ord.Sind.36/2026 - Regolamentazione della circolazione veicolare in occasione dello svolgimento della manifestazione dei mercatini di Natale ZOLLI MIA località Zolli di Roccabascerana.",
+    "num_pub": "698",
+    "tipo": "ORDINANZA SINDACALE",
+    "sender": "VICESINDACO FUCCI ALBINO",
+    "act_number": "36",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "0d2962b463c4c75987922f8dfca95090a351534b0ee2da38c60a55cc3a01cc69",
+    "revision_fingerprint": "0d2962b463c4c75987922f8dfca95090a351534b0ee2da38c60a55cc3a01cc69",
+    "revision_snapshot": {
+      "date": "11-12-2026",
+      "date_end": "26-12-2026",
+      "sender": "VICESINDACO FUCCI ALBINO",
+      "act_number": "36",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "afe6fb3db0550c9c8f0dae45b843ca173dd7d180379f6d771c072dc2a8c73da6"
+      ],
+      "attachment_name_hashes": [
+        "e7749eae1da90a2d"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:58142c0d80055df7228404eb": {
+    "notified": false,
+    "date": "11-12-2026",
+    "date_end": "31-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:58142c0d80055df7228404eb",
+    "legacy_ids": [
+      "239e9a2873a92d2b"
+    ],
+    "title": "Deposito atti nella casa del comune",
+    "num_pub": "697",
+    "tipo": "AVVISI DI DEPOSITO",
+    "sender": "STAZIONE CARABINIERI ROCCABASCERANA",
+    "act_number": "",
+    "register_number": ""
+  },
+  "v2:61b3ae48c43c6b33baf0f573": {
+    "notified": false,
+    "date": "11-12-2026",
+    "date_end": "26-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:61b3ae48c43c6b33baf0f573",
+    "legacy_ids": [
+      "caf0e759006ebec9"
+    ],
+    "title": "Fondo politiche della famiglia attività socio-educative a favore dei minori - Liquidazione APS Pro Loco Roccabascerana.",
+    "num_pub": "696",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "280",
+    "register_number": ""
+  },
+  "v2:94fd7a6a006ab9ae9d62d4e8": {
+    "notified": false,
+    "date": "11-12-2026",
+    "date_end": "26-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:94fd7a6a006ab9ae9d62d4e8",
+    "legacy_ids": [
+      "0c2222d8c0622d24"
+    ],
+    "title": "RIVERSAMENTO/RIMBORSO PER SOMME ERRONEAMENTE VERSATE PER IMU AL COMUNE DI ROCCABASCERANA",
+    "num_pub": "695",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "259",
+    "register_number": ""
   }
 }
