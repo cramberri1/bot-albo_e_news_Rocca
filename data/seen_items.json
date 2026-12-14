@@ -13585,9 +13585,7 @@
     "sender": "ARCH. PETILLO ALFONSO",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "3f6f227656b00fd18221d8fc405299bebda00ef5065201c0774caaa1d9d60716",
+    "delivery_pending": false,
     "revision_fingerprint": "3f6f227656b00fd18221d8fc405299bebda00ef5065201c0774caaa1d9d60716",
     "revision_snapshot": {
       "date": "14-12-2026",
@@ -13603,6 +13601,7 @@
         "7fa32e0a90a84427"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-14T07:51:41Z"
   }
 }
