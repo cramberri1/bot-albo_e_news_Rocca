@@ -13618,9 +13618,7 @@
     "sender": "PROVINCIA DI AVELLINO (SUA)",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "edf0966bc7708ac05bcc635260330818e9ff8af005532f3c87b5fe5fa2a5f313",
+    "delivery_pending": false,
     "date": "14-12-2026",
     "date_end": "13-01-2027",
     "expired": false,
@@ -13647,6 +13645,7 @@
         "f85156632ae23c17"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-14T11:51:13Z"
   }
 }
