@@ -13567,5 +13567,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-13T18:41:53Z"
+  },
+  "v2:d190928304adf28e5af0181a": {
+    "notified": false,
+    "date": "14-12-2026",
+    "date_end": "29-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:d190928304adf28e5af0181a",
+    "legacy_ids": [
+      "74473a36483f7a68",
+      "v2:d190928304adf28e5af0181a"
+    ],
+    "title": "AUTORIZZAZIONE PAESAGGISTICA SEMPLIFICATA N. 01/2026",
+    "num_pub": "699",
+    "tipo": "AUTORIZZAZIONE",
+    "sender": "ARCH. PETILLO ALFONSO",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "3f6f227656b00fd18221d8fc405299bebda00ef5065201c0774caaa1d9d60716",
+    "revision_fingerprint": "3f6f227656b00fd18221d8fc405299bebda00ef5065201c0774caaa1d9d60716",
+    "revision_snapshot": {
+      "date": "14-12-2026",
+      "date_end": "29-12-2026",
+      "sender": "ARCH. PETILLO ALFONSO",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "b05f18c3771a4b17d5a0bde3d0a48b62b252c879d42bc03ad015887ede460bed"
+      ],
+      "attachment_name_hashes": [
+        "7fa32e0a90a84427"
+      ]
+    },
+    "revision": 1
   }
 }
