@@ -13609,7 +13609,8 @@
     "identity_version": 2,
     "primary_id": "v2:81c94ae81551cbabb837409c",
     "legacy_ids": [
-      "4202ef3d878a7598"
+      "4202ef3d878a7598",
+      "v2:81c94ae81551cbabb837409c"
     ],
     "title": "Generico - Protocollo In uscita: 0065498/2026 - SUA_COMUNE DI ROCCABASCERANA_\"LAVORI DI MESSA IN SICUREZZA E RIAMMAGLIAMENTO DELLE STRADE DI COLLEGAMENTO TRA LA ZONA INDUSTRIALE DEL COMUNE DI ROCCABASCERANA E LA ZONA ASI DELLA VAL",
     "num_pub": "700",
@@ -13619,6 +13620,33 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": ""
+    "pending_version": "edf0966bc7708ac05bcc635260330818e9ff8af005532f3c87b5fe5fa2a5f313",
+    "date": "14-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "revision_fingerprint": "edf0966bc7708ac05bcc635260330818e9ff8af005532f3c87b5fe5fa2a5f313",
+    "revision_snapshot": {
+      "date": "14-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "PROVINCIA DI AVELLINO (SUA)",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 5,
+      "attachment_sha256": [
+        "251dc682344fa379a5192eb25fb706e53c43def48053f42519de34bfcf8c8c64",
+        "e7a9615bb97a748abb72ad5fa87e0f39aa3ddb6849a8a32d95564d4a9d6d8872",
+        "ed1f3560b9e0161cc6dd897c61881e78c75bf6b957c2f09513ba5888288c510e",
+        "f85b186e1bd682b8a7dd0dd3bea5e1e2609580245d1ca1dfaccb5e3889ef6570",
+        "fb83c18e288e23c4f394071c20d0cca646ccc3a4b8de92751277803ea8bfd133"
+      ],
+      "attachment_name_hashes": [
+        "01cc2f5c0e72d208",
+        "0ad3c30a35964de5",
+        "4bd8d268c5b97af9",
+        "897260d96fc5653b",
+        "f85156632ae23c17"
+      ]
+    },
+    "revision": 1
   }
 }
