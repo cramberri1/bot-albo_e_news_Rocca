@@ -13725,5 +13725,46 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-15T08:08:55Z"
+  },
+  "v2:4705236f473850ca357ce169": {
+    "notified": false,
+    "date": "15-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:4705236f473850ca357ce169",
+    "legacy_ids": [
+      "7ce77c22a6198e0f",
+      "v2:4705236f473850ca357ce169"
+    ],
+    "title": "Approvazione schema di bilancio di previsione finanziario 2027/2029",
+    "num_pub": "703",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "79",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "70360c5cf1b94fe20ca3c384d0fcc125eade3a43ebd95e2d9541afbc46729c06",
+    "revision_fingerprint": "70360c5cf1b94fe20ca3c384d0fcc125eade3a43ebd95e2d9541afbc46729c06",
+    "revision_snapshot": {
+      "date": "15-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "79",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "4af18709afe8d6526e5fd3fe11a631b84a534f4d7cf375f0434b6476739d1930",
+        "652b1c2eadf4d42f132ea7c06d396b75ce3ab2af25a9d88fd08857b40668e03d",
+        "83066e13dc136a9ae200c671823d2663b85308552090e5eb8a17e13740b38f14"
+      ],
+      "attachment_name_hashes": [
+        "13add136f321ae9f",
+        "2c9d775c4d0c590a",
+        "a5fb73edf489871c"
+      ]
+    },
+    "revision": 1
   }
 }
