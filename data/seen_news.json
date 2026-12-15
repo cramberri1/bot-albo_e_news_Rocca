@@ -1113,5 +1113,14 @@
     "description": "Anno 2026 e anno educativo 2026/2027.",
     "notified": true,
     "delivery_pending": false
+  },
+  "215": {
+    "title": "Selezione beneficiari per l'erogazione di vouchers farmaceutici.",
+    "category": "Avviso",
+    "date": "14-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_215.html",
+    "description": "Tredicesima edizione progetti area tematiche socio-sanitarie C.I.S.S.",
+    "notified": false,
+    "delivery_pending": true
   }
 }
