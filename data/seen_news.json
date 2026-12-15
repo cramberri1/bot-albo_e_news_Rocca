@@ -1104,5 +1104,14 @@
     "description": "Presso la sala consiliare del Municipio il 15.12.2026",
     "notified": true,
     "delivery_pending": false
+  },
+  "214": {
+    "title": "Approvazione di avviso pubblico per l'assegnazione di contributi alle famiglie residenti per l'iscrizione e la frequenza di asili nido",
+    "category": "Avviso",
+    "date": "24-11-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_214.html",
+    "description": "Anno 2026 e anno educativo 2026/2027.",
+    "notified": false,
+    "delivery_pending": true
   }
 }
