@@ -13647,5 +13647,61 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-14T11:51:13Z"
+  },
+  "v2:fa613eb35360525f036f6485": {
+    "notified": false,
+    "date": "14-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:fa613eb35360525f036f6485",
+    "legacy_ids": [
+      "9f243a8a8b0ad58f",
+      "v2:fa613eb35360525f036f6485"
+    ],
+    "title": "Selezione beneficiari per l'erogazione di vouchers farmaceutici.  Tredicesima edizione progetti area tematiche socio-sanitarie C.I.S.S.",
+    "num_pub": "702",
+    "tipo": "AVVISO",
+    "sender": "RESPONSABILE SETTORE AMMINISTRATIVO ED ECONOMICO FINANZIARIO",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "009c2bf880e663c8bc958468fed5adbe6a5c72ecc9bf84b26de28127672c0a87",
+    "revision_fingerprint": "009c2bf880e663c8bc958468fed5adbe6a5c72ecc9bf84b26de28127672c0a87",
+    "revision_snapshot": {
+      "date": "14-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "RESPONSABILE SETTORE AMMINISTRATIVO ED ECONOMICO FINANZIARIO",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 2,
+      "attachment_sha256": [
+        "75b5d541e6fc54709aa39501f9aec426b8f976b2917020868ddfe11241af8bdb",
+        "ae763743294ec3c4057fd1b33805cc4faeb66864ab0118775c1f80b991afa304"
+      ],
+      "attachment_name_hashes": [
+        "19e750368859f759",
+        "c91951446f450361"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:90fe62581a5a5c9511bdd261": {
+    "notified": false,
+    "date": "14-12-2026",
+    "date_end": "29-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:90fe62581a5a5c9511bdd261",
+    "legacy_ids": [
+      "0cdfb7f1fd0e4360"
+    ],
+    "title": "Selezione beneficiari per l'erogazione di vouchers farmaceutici.  Tredicesima edizione progetti area tematiche socio-sanitarie C.I.S.S.",
+    "num_pub": "701",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "282",
+    "register_number": ""
   }
 }
