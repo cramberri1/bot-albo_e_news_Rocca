@@ -13665,9 +13665,7 @@
     "sender": "RESPONSABILE SETTORE AMMINISTRATIVO ED ECONOMICO FINANZIARIO",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "009c2bf880e663c8bc958468fed5adbe6a5c72ecc9bf84b26de28127672c0a87",
+    "delivery_pending": false,
     "revision_fingerprint": "009c2bf880e663c8bc958468fed5adbe6a5c72ecc9bf84b26de28127672c0a87",
     "revision_snapshot": {
       "date": "14-12-2026",
@@ -13685,7 +13683,8 @@
         "c91951446f450361"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-15T06:00:00Z"
   },
   "v2:90fe62581a5a5c9511bdd261": {
     "notified": false,
