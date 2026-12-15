@@ -13694,13 +13694,37 @@
     "identity_version": 2,
     "primary_id": "v2:90fe62581a5a5c9511bdd261",
     "legacy_ids": [
-      "0cdfb7f1fd0e4360"
+      "0cdfb7f1fd0e4360",
+      "v2:90fe62581a5a5c9511bdd261"
     ],
     "title": "Selezione beneficiari per l'erogazione di vouchers farmaceutici.  Tredicesima edizione progetti area tematiche socio-sanitarie C.I.S.S.",
     "num_pub": "701",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "282",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "46a16dccc7a874197d0699e7268346e6d931887c122a58a4eb43ba9561c71df6",
+    "revision_fingerprint": "46a16dccc7a874197d0699e7268346e6d931887c122a58a4eb43ba9561c71df6",
+    "revision_snapshot": {
+      "date": "14-12-2026",
+      "date_end": "29-12-2026",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "282",
+      "register_number": "",
+      "attachment_count": 3,
+      "attachment_sha256": [
+        "742e047145a8e73805ec75fced5bf627f15cb394ca07738fe8e48b922c8bd8c4",
+        "75b5d541e6fc54709aa39501f9aec426b8f976b2917020868ddfe11241af8bdb",
+        "ae763743294ec3c4057fd1b33805cc4faeb66864ab0118775c1f80b991afa304"
+      ],
+      "attachment_name_hashes": [
+        "9686269d7335933b",
+        "d1931d69bb9ee9ff",
+        "decabab2f12225cc"
+      ]
+    },
+    "revision": 1
   }
 }
