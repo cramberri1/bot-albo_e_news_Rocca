@@ -13649,7 +13649,7 @@
     "last_revision_check_at": "2026-12-14T11:51:13Z"
   },
   "v2:fa613eb35360525f036f6485": {
-    "notified": false,
+    "notified": true,
     "date": "14-12-2026",
     "date_end": "30-12-2026",
     "expired": false,
