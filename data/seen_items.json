@@ -13810,14 +13810,34 @@
     "identity_version": 2,
     "primary_id": "v2:6e9199579a3e5034528047ba",
     "legacy_ids": [
-      "6e70cd88cd48e46d"
+      "6e70cd88cd48e46d",
+      "v2:6e9199579a3e5034528047ba"
     ],
     "title": "Contributo per la spesa di progettazione relativa a interventi di messa in sicurezza del territorio a rischio idrogeologico, annualità 2027 (art. 1, commi 51-58, della L. 27 dicembre 2019, n. 160). Atto di indirizzo per la presentazione della richiesta di contributo per tre interventi.",
     "num_pub": "705",
     "tipo": "DELIBERE DI GIUNTA",
     "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
     "act_number": "81",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "96f2102cd7358deb5730c61b599e290bf521867b0b2c825b2e2308643e64e28e",
+    "revision_fingerprint": "96f2102cd7358deb5730c61b599e290bf521867b0b2c825b2e2308643e64e28e",
+    "revision_snapshot": {
+      "date": "15-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "81",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "6e7c5650e0af662fbe5f6150bb6559ac6c34f1a0e3e07692cf979f13c4ca0b9e"
+      ],
+      "attachment_name_hashes": [
+        "085fd6eb85391242"
+      ]
+    },
+    "revision": 1
   },
   "v2:ab81d9eefe0a3f98eaec1f4b": {
     "notified": false,
