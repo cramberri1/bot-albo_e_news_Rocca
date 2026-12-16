@@ -13765,5 +13765,76 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-15T10:02:28Z"
+  },
+  "v2:84bf3ff701943d68de6da89c": {
+    "notified": false,
+    "date": "15-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:84bf3ff701943d68de6da89c",
+    "legacy_ids": [
+      "8cbeb6ac0611a1b1",
+      "v2:84bf3ff701943d68de6da89c"
+    ],
+    "title": "Sentenza Tar Lazio - Roma, sez. IV Bis, n. 16844/2025, (R.G. 11829/2021), Comune di Roccabascerana C/ Presidenza del Consiglio dei Ministri. Autorizzazione a proporre opposizione e mandato al Responsabile del Settore per l'individuazione del legale",
+    "num_pub": "706",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "82",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "4fdb2bdd4f75b1b0287cffc27caec3aa8fd097f29728e3e8a71645ebe8415922",
+    "revision_fingerprint": "4fdb2bdd4f75b1b0287cffc27caec3aa8fd097f29728e3e8a71645ebe8415922",
+    "revision_snapshot": {
+      "date": "15-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "82",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "7d66e25aebdea64efbcabe141ae71f268c5ae3b9349c575dd9018c3661841dc7"
+      ],
+      "attachment_name_hashes": [
+        "788d61fd4d8b9f83"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:6e9199579a3e5034528047ba": {
+    "notified": false,
+    "date": "15-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6e9199579a3e5034528047ba",
+    "legacy_ids": [
+      "6e70cd88cd48e46d"
+    ],
+    "title": "Contributo per la spesa di progettazione relativa a interventi di messa in sicurezza del territorio a rischio idrogeologico, annualità 2027 (art. 1, commi 51-58, della L. 27 dicembre 2019, n. 160). Atto di indirizzo per la presentazione della richiesta di contributo per tre interventi.",
+    "num_pub": "705",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "81",
+    "register_number": ""
+  },
+  "v2:ab81d9eefe0a3f98eaec1f4b": {
+    "notified": false,
+    "date": "15-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:ab81d9eefe0a3f98eaec1f4b",
+    "legacy_ids": [
+      "2a94c32697324318"
+    ],
+    "title": "Concessione patrocinio Libera Associazione San Nicola. Presepe vivente per il 19/12/2026",
+    "num_pub": "704",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "80",
+    "register_number": ""
   }
 }
