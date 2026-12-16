@@ -1122,5 +1122,14 @@
     "description": "Tredicesima edizione progetti area tematiche socio-sanitarie C.I.S.S.",
     "notified": true,
     "delivery_pending": false
+  },
+  "216": {
+    "title": "Fuori Servizio Idrico del 16 dicembre 2026",
+    "category": "Avviso",
+    "date": "16-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_216.html",
+    "description": "Sospensione del Servizio dalle ore 8:30 alle  ore 12:00",
+    "notified": false,
+    "delivery_pending": true
   }
 }
