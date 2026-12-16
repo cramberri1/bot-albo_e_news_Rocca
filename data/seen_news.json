@@ -1129,7 +1129,7 @@
     "date": "16-12-2026",
     "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_216.html",
     "description": "Sospensione del Servizio dalle ore 8:30 alle  ore 12:00",
-    "notified": false,
+    "notified": true,
     "delivery_pending": true
   }
 }
