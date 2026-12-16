@@ -13846,13 +13846,33 @@
     "identity_version": 2,
     "primary_id": "v2:ab81d9eefe0a3f98eaec1f4b",
     "legacy_ids": [
-      "2a94c32697324318"
+      "2a94c32697324318",
+      "v2:ab81d9eefe0a3f98eaec1f4b"
     ],
     "title": "Concessione patrocinio Libera Associazione San Nicola. Presepe vivente per il 19/12/2026",
     "num_pub": "704",
     "tipo": "DELIBERE DI GIUNTA",
     "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
     "act_number": "80",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "efb7489e874b48a5ff52a8d42a80d47b5d806ac9bc956ffd4dac97585f75a288",
+    "revision_fingerprint": "efb7489e874b48a5ff52a8d42a80d47b5d806ac9bc956ffd4dac97585f75a288",
+    "revision_snapshot": {
+      "date": "15-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "80",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "bbddb9d44d294bc33397f6fc13ec3435fa108f1eb37edfaa3ce4f8eec226ddb3"
+      ],
+      "attachment_name_hashes": [
+        "356478dfc457e7c9"
+      ]
+    },
+    "revision": 1
   }
 }
