@@ -14019,7 +14019,7 @@
     "last_revision_check_at": "2026-12-17T16:33:03Z"
   },
   "v2:7aecce86d18b0c97ed0ed82c": {
-    "notified": false,
+    "notified": true,
     "date": "17-12-2026",
     "date_end": "01-01-2027",
     "expired": false,
