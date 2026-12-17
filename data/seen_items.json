@@ -13918,14 +13918,34 @@
     "identity_version": 2,
     "primary_id": "v2:c011a2c040e0d10050b395ea",
     "legacy_ids": [
-      "28894fdf44880bb2"
+      "28894fdf44880bb2",
+      "v2:c011a2c040e0d10050b395ea"
     ],
     "title": "Affidamento diretto e impegno di spesa per la fornitura con posa in opera e il ripristino funzionale dell'impianto audio dell'edificio denominato \"Centro arte e cultura\" sito alla frazione Cassano Caudino del comune di Roccabascerana.",
     "num_pub": "712",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "103",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "f2910d293faedfcdaa60b681223139d218967d6f9601d205ac101d55813f46da",
+    "revision_fingerprint": "f2910d293faedfcdaa60b681223139d218967d6f9601d205ac101d55813f46da",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "103",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "5eee15bf4c88eacc73a617219588eaa1b1ded40fc70685acd776c77ebdb41f10"
+      ],
+      "attachment_name_hashes": [
+        "029278c2dd5ccbc5"
+      ]
+    },
+    "revision": 1
   },
   "v2:03d5e553038795faea583b4c": {
     "notified": false,
