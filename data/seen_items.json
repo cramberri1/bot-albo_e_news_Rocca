@@ -13954,14 +13954,34 @@
     "identity_version": 2,
     "primary_id": "v2:03d5e553038795faea583b4c",
     "legacy_ids": [
-      "9336c07d3b7e60c7"
+      "9336c07d3b7e60c7",
+      "v2:03d5e553038795faea583b4c"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"SERVIZI CIMITERIALI NEL TERRITORIO DEL COMUNE DI ROCCABASCERANA\" - Ditta: Partenio Service Roma Soc. Coop. - Periodo Novembre 2026",
     "num_pub": "711",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "100",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "6fac7332f853c819a74893e2eaef71ef21418c552e5ea04a49abb22761981e66",
+    "revision_fingerprint": "6fac7332f853c819a74893e2eaef71ef21418c552e5ea04a49abb22761981e66",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "100",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "247ae82aa4aff65f8f65085977ae1f0c2734bcf365d716599ac968f99fe87109"
+      ],
+      "attachment_name_hashes": [
+        "103511f7c76962be"
+      ]
+    },
+    "revision": 1
   },
   "v2:485b68d68ae8c2288fa04474": {
     "notified": false,
