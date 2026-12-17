@@ -13990,14 +13990,34 @@
     "identity_version": 2,
     "primary_id": "v2:485b68d68ae8c2288fa04474",
     "legacy_ids": [
-      "516eddf6fccd531e"
+      "516eddf6fccd531e",
+      "v2:485b68d68ae8c2288fa04474"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"SERVIZI DI SPAZZAMENTO E CURA DEL VERDE COMUNALE NEL COMUNE DI ROCCABASCERANA\" - Ditta: Partenio Service Roma Soc. Coop. - Periodo Novembre 2026",
     "num_pub": "710",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "99",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "c5ba6c97e25a259a14f2a1af639974432c5b61800a4e4b81a9869d5c1adca7f8",
+    "revision_fingerprint": "c5ba6c97e25a259a14f2a1af639974432c5b61800a4e4b81a9869d5c1adca7f8",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "99",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "fc60c949ea0677adba1fa07e58c8ebfce182f02b9f268d0d880eccc28565c7e2"
+      ],
+      "attachment_name_hashes": [
+        "b3abea69c72007db"
+      ]
+    },
+    "revision": 1
   },
   "v2:7aecce86d18b0c97ed0ed82c": {
     "notified": false,
