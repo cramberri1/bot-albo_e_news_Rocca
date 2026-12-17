@@ -13873,5 +13873,144 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-17T14:17:26Z"
+  },
+  "v2:9a82f36c7edbb91423d4f372": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:9a82f36c7edbb91423d4f372",
+    "legacy_ids": [
+      "205c82ddde1cadf8",
+      "v2:9a82f36c7edbb91423d4f372"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per << Attività di monitoraggio della stabilità di n° 2 esemplari arborei e precisamente n° 1 Tiglio monumentale e n° 1 esemplare di Pino domestico radicato presso il cimitero comunale di Tufara Valle>>.",
+    "num_pub": "713",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "105",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "f6584d8bfe7269d148bff6cda04991947eaa21c955a3ade2bc486464ff9123a8",
+    "revision_fingerprint": "f6584d8bfe7269d148bff6cda04991947eaa21c955a3ade2bc486464ff9123a8",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "105",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "3820bad71ec88eae1859196ac5d4c260301cb2edc384ff77cd04dfac778ad3cd"
+      ],
+      "attachment_name_hashes": [
+        "f0693244eb65d969"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:c011a2c040e0d10050b395ea": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:c011a2c040e0d10050b395ea",
+    "legacy_ids": [
+      "28894fdf44880bb2"
+    ],
+    "title": "Affidamento diretto e impegno di spesa per la fornitura con posa in opera e il ripristino funzionale dell'impianto audio dell'edificio denominato \"Centro arte e cultura\" sito alla frazione Cassano Caudino del comune di Roccabascerana.",
+    "num_pub": "712",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "103",
+    "register_number": ""
+  },
+  "v2:03d5e553038795faea583b4c": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:03d5e553038795faea583b4c",
+    "legacy_ids": [
+      "9336c07d3b7e60c7"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"SERVIZI CIMITERIALI NEL TERRITORIO DEL COMUNE DI ROCCABASCERANA\" - Ditta: Partenio Service Roma Soc. Coop. - Periodo Novembre 2026",
+    "num_pub": "711",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "100",
+    "register_number": ""
+  },
+  "v2:485b68d68ae8c2288fa04474": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:485b68d68ae8c2288fa04474",
+    "legacy_ids": [
+      "516eddf6fccd531e"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"SERVIZI DI SPAZZAMENTO E CURA DEL VERDE COMUNALE NEL COMUNE DI ROCCABASCERANA\" - Ditta: Partenio Service Roma Soc. Coop. - Periodo Novembre 2026",
+    "num_pub": "710",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "99",
+    "register_number": ""
+  },
+  "v2:7aecce86d18b0c97ed0ed82c": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:7aecce86d18b0c97ed0ed82c",
+    "legacy_ids": [
+      "477af424c86eb8ab"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di manutenzione ordinaria e servizi connessi per la gestione degli impianti di illuminazione pubblica del Comune di Roccabascerana\" - Ditta: SERPITEL S.A.S. - Periodo Gennaio -Dicembre 2026",
+    "num_pub": "709",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "96",
+    "register_number": ""
+  },
+  "v2:6ef3f9f0d4447c6fbb425e9a": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6ef3f9f0d4447c6fbb425e9a",
+    "legacy_ids": [
+      "7bc5dbc6057a25e6"
+    ],
+    "title": "Affidamento diretto ai sensi dell'art. 50 del d.lgs. 36/2023 per \" Servizio di redazione dello studio di indagine di archeologia preventiva, ai sensi dell'articolo 41 comma 4 del D.Lgs. 36/2023 e allegato I.8 (Verifica preventiva dell'interesse archeologico) per: \"MESSA IN SICUREZZA DEL CENTRO ABITATO AD ELEVATO RISCHIO DI FRANA PER L'AUMENTO DELLA RESILIENZA DEL TERRITORIO LOCALITÀ RURALE ZOLLI\". CUP G18H21000110006. Provvedimenti: determina di liquidazione saldo competenze tecniche.",
+    "num_pub": "708",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "90",
+    "register_number": ""
+  },
+  "v2:76acc81bfb4c13b1311582b6": {
+    "notified": false,
+    "date": "17-12-2026",
+    "date_end": "01-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:76acc81bfb4c13b1311582b6",
+    "legacy_ids": [
+      "ec30640cc3575826"
+    ],
+    "title": "\" APPALTO INTEGRATO DELLA PROGETTAZIONE ESECUTIVA E REALIZZAZIONE DEI LAVORI INERENTI \"Interventi finanziati con risorse FSC 2014; 2020 per la riduzione della dispersione idrica delle reti di distribuzione nel Distretto Calore Irpino\". CUP H13E19000300006. Impegno spesa e liquidazione per installazione contatori a servizio dei serbatoi comunali, alla società \" e-distribuzione\".",
+    "num_pub": "707",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "89",
+    "register_number": ""
   }
 }
