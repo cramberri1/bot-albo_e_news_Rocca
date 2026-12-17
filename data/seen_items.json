@@ -14026,14 +14026,34 @@
     "identity_version": 2,
     "primary_id": "v2:7aecce86d18b0c97ed0ed82c",
     "legacy_ids": [
-      "477af424c86eb8ab"
+      "477af424c86eb8ab",
+      "v2:7aecce86d18b0c97ed0ed82c"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"Servizio di manutenzione ordinaria e servizi connessi per la gestione degli impianti di illuminazione pubblica del Comune di Roccabascerana\" - Ditta: SERPITEL S.A.S. - Periodo Gennaio -Dicembre 2026",
     "num_pub": "709",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "96",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "1167ec74213407ba20b6470d2efae9e6fbe3994febcc2229a3f73f16be4eb377",
+    "revision_fingerprint": "1167ec74213407ba20b6470d2efae9e6fbe3994febcc2229a3f73f16be4eb377",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "96",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "3ca95d34ed372cf779be3955b761cfb4fd59d6cf307e8f57a89d1dae1a3e2d80"
+      ],
+      "attachment_name_hashes": [
+        "34e98b6db0e1de83"
+      ]
+    },
+    "revision": 1
   },
   "v2:6ef3f9f0d4447c6fbb425e9a": {
     "notified": false,
