@@ -14098,13 +14098,33 @@
     "identity_version": 2,
     "primary_id": "v2:76acc81bfb4c13b1311582b6",
     "legacy_ids": [
-      "ec30640cc3575826"
+      "ec30640cc3575826",
+      "v2:76acc81bfb4c13b1311582b6"
     ],
     "title": "\" APPALTO INTEGRATO DELLA PROGETTAZIONE ESECUTIVA E REALIZZAZIONE DEI LAVORI INERENTI \"Interventi finanziati con risorse FSC 2014; 2020 per la riduzione della dispersione idrica delle reti di distribuzione nel Distretto Calore Irpino\". CUP H13E19000300006. Impegno spesa e liquidazione per installazione contatori a servizio dei serbatoi comunali, alla società \" e-distribuzione\".",
     "num_pub": "707",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "89",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "af33ff500efc5398719c52e2b2ba886e9a076f36686b917801ca3dfbe999faa7",
+    "revision_fingerprint": "af33ff500efc5398719c52e2b2ba886e9a076f36686b917801ca3dfbe999faa7",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "89",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "f6e0bfc1b90346a4d4798c3bef749aac0f7222ede1fc77fc5f24f254c4ef7e34"
+      ],
+      "attachment_name_hashes": [
+        "375c22f8240e5625"
+      ]
+    },
+    "revision": 1
   }
 }
