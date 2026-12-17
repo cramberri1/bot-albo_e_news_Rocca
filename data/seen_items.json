@@ -14062,14 +14062,34 @@
     "identity_version": 2,
     "primary_id": "v2:6ef3f9f0d4447c6fbb425e9a",
     "legacy_ids": [
-      "7bc5dbc6057a25e6"
+      "7bc5dbc6057a25e6",
+      "v2:6ef3f9f0d4447c6fbb425e9a"
     ],
     "title": "Affidamento diretto ai sensi dell'art. 50 del d.lgs. 36/2023 per \" Servizio di redazione dello studio di indagine di archeologia preventiva, ai sensi dell'articolo 41 comma 4 del D.Lgs. 36/2023 e allegato I.8 (Verifica preventiva dell'interesse archeologico) per: \"MESSA IN SICUREZZA DEL CENTRO ABITATO AD ELEVATO RISCHIO DI FRANA PER L'AUMENTO DELLA RESILIENZA DEL TERRITORIO LOCALITÀ RURALE ZOLLI\". CUP G18H21000110006. Provvedimenti: determina di liquidazione saldo competenze tecniche.",
     "num_pub": "708",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "90",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "cbc98172f84aa657ef1a2f7f2c90196088679165f5f3b345f2c02666b30e0ff2",
+    "revision_fingerprint": "cbc98172f84aa657ef1a2f7f2c90196088679165f5f3b345f2c02666b30e0ff2",
+    "revision_snapshot": {
+      "date": "17-12-2026",
+      "date_end": "01-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "90",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "c3e76333a9716adb85f90a7d7236d65a67347bd709594e255455764ec3b48298"
+      ],
+      "attachment_name_hashes": [
+        "f8643287a2932c5c"
+      ]
+    },
+    "revision": 1
   },
   "v2:76acc81bfb4c13b1311582b6": {
     "notified": false,
