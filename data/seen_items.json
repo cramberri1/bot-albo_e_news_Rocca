@@ -13911,7 +13911,7 @@
     "last_revision_check_at": "2026-12-17T16:33:03Z"
   },
   "v2:c011a2c040e0d10050b395ea": {
-    "notified": false,
+    "notified": true,
     "date": "17-12-2026",
     "date_end": "01-01-2027",
     "expired": false,
