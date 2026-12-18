@@ -14199,5 +14199,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-18T10:32:34Z"
+  },
+  "v2:658161cc902cc9c78df2c0d0": {
+    "notified": false,
+    "date": "18-12-2026",
+    "date_end": "02-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:658161cc902cc9c78df2c0d0",
+    "legacy_ids": [
+      "c5a9295eee689df1",
+      "v2:658161cc902cc9c78df2c0d0"
+    ],
+    "title": "Ord. Sind. n.37/2026 - Lavori urgenti su pozzetto della rete idrica in Via Vittorio Veneto - Disciplina temporanea della circolazione per la giornata di lunedì 21 dicembre 2026.",
+    "num_pub": "716",
+    "tipo": "ORDINANZA SINDACALE",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "911ebf8a269efc9481e5be23dae82f04a60484ad59f429bcd0467e35443965b9",
+    "revision_fingerprint": "911ebf8a269efc9481e5be23dae82f04a60484ad59f429bcd0467e35443965b9",
+    "revision_snapshot": {
+      "date": "18-12-2026",
+      "date_end": "02-01-2027",
+      "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "3e904f61c86aef4854d812ce537d358899e60b4712995f3588eb8c6a1ba22137"
+      ],
+      "attachment_name_hashes": [
+        "b986fee8c49afb5f"
+      ]
+    },
+    "revision": 1
   }
 }
