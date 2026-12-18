@@ -14161,5 +14161,44 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-18T09:44:25Z"
+  },
+  "v2:40226bbd14bcbfcd658b28a1": {
+    "notified": false,
+    "date": "18-12-2026",
+    "date_end": "02-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:40226bbd14bcbfcd658b28a1",
+    "legacy_ids": [
+      "cd5d105aa992a292",
+      "v2:40226bbd14bcbfcd658b28a1"
+    ],
+    "title": "Indizione avviso pubblico per la formazione elenco Operatori Economici 2027 per Lavori pubblici di cui al Programma triennale 2027/2029, ed altri interventi di competenza dell'Ente. Approvazione Avviso pubblico per la costituzione di un elenco aperto di operatori economici da invitare per l'affidamento di lavori, forniture e servizi. Modalità espletamento procedure di affidamento - Albo fornitori e piattaforme di e-procurement.",
+    "num_pub": "715",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "106",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "8c99d5c5cb9ad2102e22f7f56f4dbc2a4cd676498e0b1b8209fa8954b38d1bb4",
+    "revision_fingerprint": "8c99d5c5cb9ad2102e22f7f56f4dbc2a4cd676498e0b1b8209fa8954b38d1bb4",
+    "revision_snapshot": {
+      "date": "18-12-2026",
+      "date_end": "02-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "106",
+      "register_number": "",
+      "attachment_count": 2,
+      "attachment_sha256": [
+        "39608e5d2941b72703d6332c8cdd74232974557327a7ba01055cba113161faba",
+        "d7bcfc9580c8c240ef60bd1615b6a62e7348607489a9e1a5fd5a18752935d121"
+      ],
+      "attachment_name_hashes": [
+        "d8092aa4bb4fc728",
+        "de7dff11daefbdc3"
+      ]
+    },
+    "revision": 1
   }
 }
