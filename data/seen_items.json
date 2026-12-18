@@ -14143,9 +14143,7 @@
     "sender": "AGENZIA ENTRATE RISCOSSIONE",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "c3641fdda5fbebf2e1ec8cbab95183151262590a424cb16a3620a431f0e82333",
+    "delivery_pending": false,
     "revision_fingerprint": "c3641fdda5fbebf2e1ec8cbab95183151262590a424cb16a3620a431f0e82333",
     "revision_snapshot": {
       "date": "18-12-2026",
@@ -14161,6 +14159,7 @@
         "a47b6c3964505cc5"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-18T09:44:25Z"
   }
 }
