@@ -14163,7 +14163,7 @@
     "last_revision_check_at": "2026-12-18T09:44:25Z"
   },
   "v2:40226bbd14bcbfcd658b28a1": {
-    "notified": false,
+    "notified": true,
     "date": "18-12-2026",
     "date_end": "02-01-2027",
     "expired": false,
