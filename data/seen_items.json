@@ -2893,7 +2893,7 @@
     "date": "30-01-2026",
     "date_end": "31-01-2027",
     "expired": false,
-    "last_revision_check_at": "2026-12-19T10:10:54Z",
+    "last_revision_check_at": "2026-12-19T11:15:25Z",
     "delivery_pending": false,
     "revision_fingerprint": "0dffd967df4bf5de1b04a968ffb6044aa2399e9fad137cb63273ca5d7dd73b38",
     "revision_snapshot": {
@@ -2936,7 +2936,7 @@
     "date": "30-12-2025",
     "date_end": "31-12-2026",
     "expired": false,
-    "last_revision_check_at": "2026-12-19T10:10:54Z",
+    "last_revision_check_at": "2026-12-19T11:15:25Z",
     "delivery_pending": false,
     "revision_fingerprint": "274da7318cb2de3c4bd1835a7e1f91b0012d7f9f9925298c141f489a585bf8a0",
     "revision_snapshot": {
@@ -11822,7 +11822,7 @@
       ]
     },
     "revision": 1,
-    "last_revision_check_at": "2026-12-19T10:10:54Z"
+    "last_revision_check_at": "2026-12-19T11:15:25Z"
   },
   "v2:6d7bd1e8f39a4c0d76f2d63a": {
     "notified": true,
