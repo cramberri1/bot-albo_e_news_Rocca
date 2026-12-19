@@ -1131,5 +1131,14 @@
     "description": "Sospensione del Servizio dalle ore 8:30 alle  ore 12:00",
     "notified": true,
     "delivery_pending": false
+  },
+  "217": {
+    "title": "Fuori Servizio del 21 dicembre 2026 fraz. Zolli",
+    "category": "Avviso",
+    "date": "19-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_217.html",
+    "description": "Interruzione della fornitura dalle ore 9.00 alle ore 16.00",
+    "notified": false,
+    "delivery_pending": true
   }
 }
