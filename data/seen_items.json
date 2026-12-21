@@ -14271,5 +14271,93 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-21T13:34:23Z"
+  },
+  "v2:5c12c59a49c8144f2544185b": {
+    "notified": false,
+    "date": "21-12-2026",
+    "date_end": "05-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:5c12c59a49c8144f2544185b",
+    "legacy_ids": [
+      "5359174484bd3b36",
+      "v2:5c12c59a49c8144f2544185b"
+    ],
+    "title": "Liquidazione servizio di supporto al processo di inserimento e aggiornamento dei dati georeferenziati dei numeri civici, Finanziato con PIANO NAZIONALE DI RIPRESA E RESILIENZA DALL'UNIONE EUROPEA  NextGenerationEUAvviso Misura 1.3.1 - Piattaforma Digitale Nazionale Dati\"  Archivio dei Numeri Civici delle Strade Urbane (ANNCSU) - PNRR",
+    "num_pub": "721",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "286",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "b466f63a6b5a80d6d9e41d061d25600685049603eb1f257c0913ba554868c8cc",
+    "revision_fingerprint": "b466f63a6b5a80d6d9e41d061d25600685049603eb1f257c0913ba554868c8cc",
+    "revision_snapshot": {
+      "date": "21-12-2026",
+      "date_end": "05-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "286",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "cac3a5a4889179fc8c9ea5cfe124d5e2ba33272f7a0ddeeb05c4373a65c2a571"
+      ],
+      "attachment_name_hashes": [
+        "eb17bb8b2e4f7efa"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:c46470f51a007f2f150f1812": {
+    "notified": false,
+    "date": "21-12-2026",
+    "date_end": "05-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:c46470f51a007f2f150f1812",
+    "legacy_ids": [
+      "af56247cda769003"
+    ],
+    "title": "Procedura aperta servizio di mensa scolastica (periodo gennaio 2027 - maggio 2028) - CIG BD7034FE7D - Aggiudicazione",
+    "num_pub": "720",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "285",
+    "register_number": ""
+  },
+  "v2:537868e75824045198ccce64": {
+    "notified": false,
+    "date": "21-12-2026",
+    "date_end": "05-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:537868e75824045198ccce64",
+    "legacy_ids": [
+      "496f7a446137704d"
+    ],
+    "title": "Liquidazione competenze al Consorzio Matrix Cooperativa Sociale - III Acconto anno 2026 - Servizio di gestione ed organizzazione dei servizi di accoglienza SAI - SIPROIMI",
+    "num_pub": "719",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "284",
+    "register_number": ""
+  },
+  "v2:a7028352484a4c3923a0b4ad": {
+    "notified": false,
+    "date": "21-12-2026",
+    "date_end": "05-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:a7028352484a4c3923a0b4ad",
+    "legacy_ids": [
+      "a90fb3afa8236caa"
+    ],
+    "title": "Piattaforma di assistenza automatica (assistente virtuale) disponibile sul sito istituzionale del Comune - Liquidazione",
+    "num_pub": "718",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "268",
+    "register_number": ""
   }
 }
