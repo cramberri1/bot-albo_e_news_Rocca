@@ -14352,14 +14352,34 @@
     "identity_version": 2,
     "primary_id": "v2:537868e75824045198ccce64",
     "legacy_ids": [
-      "496f7a446137704d"
+      "496f7a446137704d",
+      "v2:537868e75824045198ccce64"
     ],
     "title": "Liquidazione competenze al Consorzio Matrix Cooperativa Sociale - III Acconto anno 2026 - Servizio di gestione ed organizzazione dei servizi di accoglienza SAI - SIPROIMI",
     "num_pub": "719",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "284",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "ff655effdeaab7822da26722fed9138a767ec503a43f06407ac857be2af49e48",
+    "revision_fingerprint": "ff655effdeaab7822da26722fed9138a767ec503a43f06407ac857be2af49e48",
+    "revision_snapshot": {
+      "date": "21-12-2026",
+      "date_end": "05-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "284",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "a5282443ab013d8c4c5874401c57617151fd5853c5a611ce2680f286f0519dd4"
+      ],
+      "attachment_name_hashes": [
+        "ac5365b1e0f049fe"
+      ]
+    },
+    "revision": 1
   },
   "v2:a7028352484a4c3923a0b4ad": {
     "notified": false,
