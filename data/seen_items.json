@@ -14237,7 +14237,7 @@
     "last_revision_check_at": "2026-12-21T08:05:16Z"
   },
   "v2:7ac1e9d042a9e46f7e8439f3": {
-    "notified": false,
+    "notified": true,
     "date": "21-12-2026",
     "date_end": "31-12-2027",
     "expired": false,
