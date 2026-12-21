@@ -1140,5 +1140,14 @@
     "description": "Interruzione della fornitura dalle ore 9.00 alle ore 16.00",
     "notified": true,
     "delivery_pending": false
+  },
+  "218": {
+    "title": "Avviso Pubblico per la costituzione di un Elenco di operatori economici, procedure di affidamento per  lavori, servizi e forniture, anno 2027",
+    "category": "Avviso",
+    "date": "21-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_218.html",
+    "description": "Lavori pubblici di cui al Programma triennale 2027/2029 ed altri interventi di competenza dell\u0019Ente.",
+    "notified": false,
+    "delivery_pending": true
   }
 }
