@@ -14388,13 +14388,33 @@
     "identity_version": 2,
     "primary_id": "v2:a7028352484a4c3923a0b4ad",
     "legacy_ids": [
-      "a90fb3afa8236caa"
+      "a90fb3afa8236caa",
+      "v2:a7028352484a4c3923a0b4ad"
     ],
     "title": "Piattaforma di assistenza automatica (assistente virtuale) disponibile sul sito istituzionale del Comune - Liquidazione",
     "num_pub": "718",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "268",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "2fab349fde43ef72ef1c2aade20c1f1a05814998f2d494a96858e6ffeb91e492",
+    "revision_fingerprint": "2fab349fde43ef72ef1c2aade20c1f1a05814998f2d494a96858e6ffeb91e492",
+    "revision_snapshot": {
+      "date": "21-12-2026",
+      "date_end": "05-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "268",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "06270f5ed4110668a173a1ff3e378c685c6eb20e3ed9d3f29eff1bc521dac5c7"
+      ],
+      "attachment_name_hashes": [
+        "afd7aa9bfc9aeeba"
+      ]
+    },
+    "revision": 1
   }
 }
