@@ -14325,9 +14325,7 @@
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "285",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "4bd4c0312338e400e0e711f52161c303cf8a596a04f5607e805f37a7a3a8fe53",
+    "delivery_pending": false,
     "revision_fingerprint": "4bd4c0312338e400e0e711f52161c303cf8a596a04f5607e805f37a7a3a8fe53",
     "revision_snapshot": {
       "date": "21-12-2026",
@@ -14343,7 +14341,8 @@
         "c3beb54c6691e4c4"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-21T18:55:57Z"
   },
   "v2:537868e75824045198ccce64": {
     "notified": false,
