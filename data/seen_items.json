@@ -14235,5 +14235,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-21T08:05:16Z"
+  },
+  "v2:7ac1e9d042a9e46f7e8439f3": {
+    "notified": false,
+    "date": "21-12-2026",
+    "date_end": "31-12-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:7ac1e9d042a9e46f7e8439f3",
+    "legacy_ids": [
+      "0dd9d62ce44ddf63",
+      "v2:7ac1e9d042a9e46f7e8439f3"
+    ],
+    "title": "Avviso pubblico per la costituzione di un Elenco di operatori economici, ai sensi dell'art. 50 e dell'art. 3 dell'Allegato II.1 del D.Lgs. 36/2023 e ss.mm.ii., procedure di affidamento per lavori, servizi e forniture, anno 2027.",
+    "num_pub": "717",
+    "tipo": "AVVISO",
+    "sender": "RESPONSABILE AREA TECNICA MANUTENTIVA",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "07766112d48b15196c41d1cfaa6454f7d1a56c5d1c5cea855133a69437a0b339",
+    "revision_fingerprint": "07766112d48b15196c41d1cfaa6454f7d1a56c5d1c5cea855133a69437a0b339",
+    "revision_snapshot": {
+      "date": "21-12-2026",
+      "date_end": "31-12-2027",
+      "sender": "RESPONSABILE AREA TECNICA MANUTENTIVA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "ad8f9a83b1101e3fd8ca6b90664fb65150c0a60adf2471dca4435b33c1c98ef4"
+      ],
+      "attachment_name_hashes": [
+        "8c37ea4536d5510a"
+      ]
+    },
+    "revision": 1
   }
 }
