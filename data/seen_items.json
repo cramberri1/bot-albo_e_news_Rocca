@@ -14487,5 +14487,76 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-22T10:11:46Z"
+  },
+  "v2:80e9bbd5586fb8756c52ab8a": {
+    "notified": false,
+    "date": "22-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:80e9bbd5586fb8756c52ab8a",
+    "legacy_ids": [
+      "b59708cd69f59221",
+      "v2:80e9bbd5586fb8756c52ab8a"
+    ],
+    "title": "Convocazione Consiglio Comunale per il 29.12.2026",
+    "num_pub": "726",
+    "tipo": "CONVOCAZIONE CONSIGLIO",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "82bd7fc7fd27740f9a4efc36107eeb135e12d5c9332fb2f5d4239f2340209548",
+    "revision_fingerprint": "82bd7fc7fd27740f9a4efc36107eeb135e12d5c9332fb2f5d4239f2340209548",
+    "revision_snapshot": {
+      "date": "22-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "20ecdafcefe9b96d27c489179d613584926df194f7b2d599a2ae7dad4db3b50b"
+      ],
+      "attachment_name_hashes": [
+        "cb2b9074d22f55b2"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:4a1bc91c7fcb23b8962a970f": {
+    "notified": false,
+    "date": "22-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:4a1bc91c7fcb23b8962a970f",
+    "legacy_ids": [
+      "0c23fb7687b05aff"
+    ],
+    "title": "POSTA CERTIFICATA: Prot.: H382_18122026_3 - Comune: SO.G.E.T. spa - Richiesta affissione all'Albo Pretorio on-line ai sensi dell'art. 60 D.P.R. 29/09/73 n. 600",
+    "num_pub": "725",
+    "tipo": "DEPOSITO",
+    "sender": "SOGET SPA",
+    "act_number": "",
+    "register_number": ""
+  },
+  "v2:79a0134a1ff1bd444a9606d1": {
+    "notified": false,
+    "date": "22-12-2026",
+    "date_end": "30-12-2026",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:79a0134a1ff1bd444a9606d1",
+    "legacy_ids": [
+      "a42dc4e29a508269"
+    ],
+    "title": "POSTA CERTIFICATA: Prot.: H382_18122026_1 - Comune: SO.G.E.T. spa - Richiesta affissione all'Albo Pretorio on-line ai sensi dell'art. 60 D.P.R. 29/09/73 n. 600",
+    "num_pub": "724",
+    "tipo": "DEPOSITO",
+    "sender": "SOGET SPA",
+    "act_number": "",
+    "register_number": ""
   }
 }
