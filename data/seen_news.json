@@ -1156,7 +1156,7 @@
     "date": "22-12-2026",
     "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_219.html",
     "description": "Prima seduta 29/12/2026 ore 10:00",
-    "notified": false,
+    "notified": true,
     "delivery_pending": true
   }
 }
