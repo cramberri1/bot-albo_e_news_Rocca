@@ -14460,13 +14460,33 @@
     "identity_version": 2,
     "primary_id": "v2:43dc4b4f7a9ca44edf25f85c",
     "legacy_ids": [
-      "c1ecf5942cad0b34"
+      "c1ecf5942cad0b34",
+      "v2:43dc4b4f7a9ca44edf25f85c"
     ],
     "title": "Gestione del servizio mensa scolastica: chiarimenti sulle procedure di controllo interno delle agevolazioni e sui profili di opportunità amministrativa",
     "num_pub": "722",
     "tipo": "DELIBERE DI CONSIGLIO",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA - SEDE",
     "act_number": "13",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "784d7d8edd7c8c097437920d95ac3d52955cc89b0d6dd71557fc534a74f26a19",
+    "revision_fingerprint": "784d7d8edd7c8c097437920d95ac3d52955cc89b0d6dd71557fc534a74f26a19",
+    "revision_snapshot": {
+      "date": "22-12-2026",
+      "date_end": "06-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA - SEDE",
+      "act_number": "13",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "b62dd7266f0729bdac61a8fed8e87601a829e9687f4d357ede2b182f79456c39"
+      ],
+      "attachment_name_hashes": [
+        "93f170ed9be9b6d9"
+      ]
+    },
+    "revision": 1
   }
 }
