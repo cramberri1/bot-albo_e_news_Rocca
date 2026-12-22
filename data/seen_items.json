@@ -14541,9 +14541,7 @@
     "sender": "SOGET SPA",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "82680e6fda28235c7cdce7c55f86733ae0d2293c7597906cc037939a5eb17501",
+    "delivery_pending": false,
     "revision_fingerprint": "82680e6fda28235c7cdce7c55f86733ae0d2293c7597906cc037939a5eb17501",
     "revision_snapshot": {
       "date": "22-12-2026",
@@ -14559,7 +14557,8 @@
         "c5bab4128d075d44"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-22T10:28:07Z"
   },
   "v2:79a0134a1ff1bd444a9606d1": {
     "notified": false,
