@@ -14568,13 +14568,33 @@
     "identity_version": 2,
     "primary_id": "v2:79a0134a1ff1bd444a9606d1",
     "legacy_ids": [
-      "a42dc4e29a508269"
+      "a42dc4e29a508269",
+      "v2:79a0134a1ff1bd444a9606d1"
     ],
     "title": "POSTA CERTIFICATA: Prot.: H382_18122026_1 - Comune: SO.G.E.T. spa - Richiesta affissione all'Albo Pretorio on-line ai sensi dell'art. 60 D.P.R. 29/09/73 n. 600",
     "num_pub": "724",
     "tipo": "DEPOSITO",
     "sender": "SOGET SPA",
     "act_number": "",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "932a851513a470bc4bdcd02e49d5ab40f9d07503901750dfce47ce9398ddf92a",
+    "revision_fingerprint": "932a851513a470bc4bdcd02e49d5ab40f9d07503901750dfce47ce9398ddf92a",
+    "revision_snapshot": {
+      "date": "22-12-2026",
+      "date_end": "30-12-2026",
+      "sender": "SOGET SPA",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "622ee8475165cd65fba29563fdfc6dba671d536906f54f34ff92cc7f5dea208e"
+      ],
+      "attachment_name_hashes": [
+        "68d69f009abe05b8"
+      ]
+    },
+    "revision": 1
   }
 }
