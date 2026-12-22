@@ -1149,5 +1149,14 @@
     "description": "Lavori pubblici di cui al Programma triennale 2027/2029 ed altri interventi di competenza dell\u0019Ente.",
     "notified": true,
     "delivery_pending": false
+  },
+  "219": {
+    "title": "Convocazione del Consiglio Comunale presso la sala Consiliare del Municipio",
+    "category": "Avviso",
+    "date": "22-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_219.html",
+    "description": "Prima seduta 29/12/2026 ore 10:00",
+    "notified": false,
+    "delivery_pending": true
   }
 }
