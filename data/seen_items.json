@@ -14595,5 +14595,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-22T10:28:07Z"
+  },
+  "v2:907a1006a0f7c76cbcbe9a79": {
+    "notified": false,
+    "date": "22-12-2026",
+    "date_end": "06-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:907a1006a0f7c76cbcbe9a79",
+    "legacy_ids": [
+      "bec1520c5fdce375",
+      "v2:907a1006a0f7c76cbcbe9a79"
+    ],
+    "title": "Concessione patrocinio per manifestazione Natale a Tufara Valle. Dicembre 2026",
+    "num_pub": "727",
+    "tipo": "DELIBERE DI GIUNTA",
+    "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+    "act_number": "83",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "d7f5fdc4cf3bb8ac873e249f18ba58f21679776cf6639edbf14eb9390c45cf1b",
+    "revision_fingerprint": "d7f5fdc4cf3bb8ac873e249f18ba58f21679776cf6639edbf14eb9390c45cf1b",
+    "revision_snapshot": {
+      "date": "22-12-2026",
+      "date_end": "06-01-2027",
+      "sender": "SEGRETARIO COMUNALE FRANCESCO PEZZOLLA",
+      "act_number": "83",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "7a823087f521d6c3edb4d269d67bb9c46c7c43260322cfc39b5c760a338ae8b5"
+      ],
+      "attachment_name_hashes": [
+        "d8846f85af960612"
+      ]
+    },
+    "revision": 1
   }
 }
