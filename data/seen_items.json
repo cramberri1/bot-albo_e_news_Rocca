@@ -14648,10 +14648,34 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": "",
+    "pending_version": "bae522b3599110e35b02c4d1765425b00e33693e5414bbb8f5ec07a9e83402ef",
     "date": "23-12-2026",
     "date_end": "22-01-2027",
-    "expired": false
+    "expired": false,
+    "revision_fingerprint": "bae522b3599110e35b02c4d1765425b00e33693e5414bbb8f5ec07a9e83402ef",
+    "revision_snapshot": {
+      "date": "23-12-2026",
+      "date_end": "22-01-2027",
+      "sender": "PROVINCIA DI AVELLINO (SUA)",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 5,
+      "attachment_sha256": [
+        "6b54b9ca7e2db351ddada1f2a8ffb4e26b2bdaa369001292dde6bde70a2186f2",
+        "6d427963376451c24161c13456724263f00df4853d93d464a865c4d136af0983",
+        "8bbd3a9d5adff0c59e3d8ee0dad73d289c9f9b19ca978a9b88e76b2ebec2e2fc",
+        "d2f32e59659003831d4fcd10d3069850cbbb1526e4ad0548beb101c90f41557b",
+        "f7506f823cedc084687536edd7e463e915f4293b38755ae0bb2c58a2f5f9ef6d"
+      ],
+      "attachment_name_hashes": [
+        "2c2cd6c24b06a27e",
+        "8e3141f20a71839d",
+        "c134d1484254dc7c",
+        "e3ed52d6fac5775b",
+        "e67ab6b677770e24"
+      ]
+    },
+    "revision": 1
   },
   "v2:47993870cb7dc2b426f4970a": {
     "notified": true,
