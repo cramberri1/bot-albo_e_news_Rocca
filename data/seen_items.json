@@ -14711,5 +14711,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-23T12:07:35Z"
+  },
+  "v2:198cb4a1371b3bb2cd731398": {
+    "notified": false,
+    "date": "23-12-2026",
+    "date_end": "07-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:198cb4a1371b3bb2cd731398",
+    "legacy_ids": [
+      "081a0c3435c09a63",
+      "v2:198cb4a1371b3bb2cd731398"
+    ],
+    "title": "Regolamentazione della circolazione veicolare su via Nazionale tratto interno P.D.Z. dall'incrocio con la SS7 Appia Km 249+500 fino all'incrocio con SS7 Appia km 249+800 per i giorni 23.12.2026 e 31.12.2026.",
+    "num_pub": "730",
+    "tipo": "ORDINANZA SINDACALE",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "38",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "11e8462d7cbf6292a4a25e71c7373c2f57ce7146d7aee600eb821c548d96786a",
+    "revision_fingerprint": "11e8462d7cbf6292a4a25e71c7373c2f57ce7146d7aee600eb821c548d96786a",
+    "revision_snapshot": {
+      "date": "23-12-2026",
+      "date_end": "07-01-2027",
+      "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+      "act_number": "38",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "5928f1db3071e0af02bcc0a2287d30aae448883c1ef892a8a8dddd8c1dd4cedd"
+      ],
+      "attachment_name_hashes": [
+        "e04ad7ab2276d311"
+      ]
+    },
+    "revision": 1
   }
 }
