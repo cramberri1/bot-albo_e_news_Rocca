@@ -14654,7 +14654,7 @@
     "expired": false
   },
   "v2:47993870cb7dc2b426f4970a": {
-    "notified": false,
+    "notified": true,
     "date": "23-12-2026",
     "date_end": "29-01-2027",
     "expired": false,
