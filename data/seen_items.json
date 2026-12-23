@@ -14652,5 +14652,42 @@
     "date": "23-12-2026",
     "date_end": "22-01-2027",
     "expired": false
+  },
+  "v2:47993870cb7dc2b426f4970a": {
+    "notified": false,
+    "date": "23-12-2026",
+    "date_end": "29-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:47993870cb7dc2b426f4970a",
+    "legacy_ids": [
+      "cac966347d296b7e",
+      "v2:47993870cb7dc2b426f4970a"
+    ],
+    "title": "0106890/2026 - Richiesta di pubblicazione AVVISO all'Albo pretorio",
+    "num_pub": "729",
+    "tipo": "AVVISO",
+    "sender": "Comune di Avellino",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "d5fc69797710e0c783ccb2bfac5a00dbe39019bb28b7c98dc1e31bf29fa68a73",
+    "revision_fingerprint": "d5fc69797710e0c783ccb2bfac5a00dbe39019bb28b7c98dc1e31bf29fa68a73",
+    "revision_snapshot": {
+      "date": "23-12-2026",
+      "date_end": "29-01-2027",
+      "sender": "Comune di Avellino",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "24b1e8e4fb272b9db42831711cde5c195c1fb07c681eff0505144d91321d3f76"
+      ],
+      "attachment_name_hashes": [
+        "6a3fab8d95449472"
+      ]
+    },
+    "revision": 1
   }
 }
