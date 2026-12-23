@@ -14637,7 +14637,8 @@
     "identity_version": 2,
     "primary_id": "v2:ef62a47cbb6ab2a980346ef6",
     "legacy_ids": [
-      "bf8e9c9f38d06590"
+      "bf8e9c9f38d06590",
+      "v2:ef62a47cbb6ab2a980346ef6"
     ],
     "title": "Generico - Protocollo In uscita: 0067188/2026 - SERVIZIO DI ACCOGLIENZA PRESSO IL COMUNE DI ROCCABASCERANA NELL?AMBITO DEL PROGETTO SAI ? SIPROIMI A FAVORE DI RICHIEDENTI E TITOLARI DI PROTEZIONE INTERNAZIONALE PER N. 30 POSTI PER",
     "num_pub": "728",
@@ -14647,6 +14648,9 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": ""
+    "pending_version": "",
+    "date": "23-12-2026",
+    "date_end": "22-01-2027",
+    "expired": false
   }
 }
