@@ -14792,14 +14792,34 @@
     "identity_version": 2,
     "primary_id": "v2:a4fce27e7df1afa68e7113e1",
     "legacy_ids": [
-      "a48308b275f22ea6"
+      "a48308b275f22ea6",
+      "v2:a4fce27e7df1afa68e7113e1"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"Conferimento Rifiuti Solidi Urbani\" - Ditta Irpiniambiente S.P.A. - Periodo Novembre 2026",
     "num_pub": "732",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "101",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "39f4c1faf07d455b31f926fd0e0d11f8b896d7152f04812e0d56ddf7565dbd16",
+    "revision_fingerprint": "39f4c1faf07d455b31f926fd0e0d11f8b896d7152f04812e0d56ddf7565dbd16",
+    "revision_snapshot": {
+      "date": "24-12-2026",
+      "date_end": "08-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "101",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "98837d8ce515fb460877fd9a8ea71d1fe623077a2471d4a64d0774e4f3a335e6"
+      ],
+      "attachment_name_hashes": [
+        "a8c5dbdbcec1af35"
+      ]
+    },
+    "revision": 1
   },
   "v2:2a0efbd09069c4c7bfaba3a0": {
     "notified": false,
