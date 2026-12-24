@@ -1166,6 +1166,6 @@
     "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_220.html",
     "description": "dalle ore 15:00 alle ore 17:00",
     "notified": true,
-    "delivery_pending": true
+    "delivery_pending": false
   }
 }
