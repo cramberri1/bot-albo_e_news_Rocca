@@ -14825,7 +14825,8 @@
     "identity_version": 2,
     "primary_id": "v2:2a0efbd09069c4c7bfaba3a0",
     "legacy_ids": [
-      "3d90c73ceb0aa874"
+      "3d90c73ceb0aa874",
+      "v2:2a0efbd09069c4c7bfaba3a0"
     ],
     "title": "Liquidazione di spesa preventivamente impegnata per \"Fornitura materiali di consumo cantieri del Comune di Roccabascerana\" - Ditta: M.G. S.R.L.S.",
     "num_pub": "734",
@@ -14835,14 +14836,34 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": ""
+    "pending_version": "ca3f533be4b6b76941f8a44d6086c0747fa8e1c11bcfe31ac98dea58456babac",
+    "date": "24-12-2026",
+    "date_end": "08-01-2027",
+    "expired": false,
+    "revision_fingerprint": "ca3f533be4b6b76941f8a44d6086c0747fa8e1c11bcfe31ac98dea58456babac",
+    "revision_snapshot": {
+      "date": "24-12-2026",
+      "date_end": "08-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "107",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "5f805f864e424e1d74c37e4ca80d11c5489c186d5065a31dd09fbadd91534e0a"
+      ],
+      "attachment_name_hashes": [
+        "27203f0cf0d8c78a"
+      ]
+    },
+    "revision": 1
   },
   "v2:6eea5f7647f243726e4972ed": {
     "notified": false,
     "identity_version": 2,
     "primary_id": "v2:6eea5f7647f243726e4972ed",
     "legacy_ids": [
-      "c847c3eee2faf86e"
+      "c847c3eee2faf86e",
+      "v2:6eea5f7647f243726e4972ed"
     ],
     "title": "Affidamento con procedura negoziata senza bando ai sensi dell'articolo 1, comma 2 lettera b) Legge 120/2020, per l'affidamento delle attività di Progettazione e Direzione Lavori e coordinamento sicurezza in fase di progettazione ed esecuzione dell' << INTERVENTO DI MITIGAZIONE DEL RISCHIO IDROGEOLOGICO A SALVAGUARDIA DEL CENTRO ABITATO TUFARA VALLE DEL VALLONE SERRETELLE >> \". CUP: G17C19000090001.\nProvvedimenti: determina di liquidazione saldo competenze tecniche relative alla progettazione esecutiva.",
     "num_pub": "733",
@@ -14852,6 +14873,9 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": ""
+    "pending_version": "",
+    "date": "24-12-2026",
+    "date_end": "08-01-2027",
+    "expired": false
   }
 }
