@@ -14747,5 +14747,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-24T10:35:58Z"
+  },
+  "v2:4bc7adbf2f47a688eafafacd": {
+    "notified": false,
+    "date": "24-12-2026",
+    "date_end": "08-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:4bc7adbf2f47a688eafafacd",
+    "legacy_ids": [
+      "49b6a2b79b49f148",
+      "v2:4bc7adbf2f47a688eafafacd"
+    ],
+    "title": "ORD. SIND. 39/2026 - Regolamentazione della circolazione veicolare su strade del centro abitato di Tuoro pr la manifestazione del Presepe Vivente per il giorno 27/12/2026.",
+    "num_pub": "731",
+    "tipo": "DECRETO SINDACALE",
+    "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+    "act_number": "39",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "d876317e001c980145a805e3a7afaabb240a451adb3cccfa0b4384fd288c2fdf",
+    "revision_fingerprint": "d876317e001c980145a805e3a7afaabb240a451adb3cccfa0b4384fd288c2fdf",
+    "revision_snapshot": {
+      "date": "24-12-2026",
+      "date_end": "08-01-2027",
+      "sender": "SINDACO COMUNE DI ROCCABASCERANA",
+      "act_number": "39",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "feef7df690be78cf64951b2bf6a1b8c8fbdcdd0946dfdc2ab3955026d2021ff8"
+      ],
+      "attachment_name_hashes": [
+        "b75ae8666a07824a"
+      ]
+    },
+    "revision": 1
   }
 }
