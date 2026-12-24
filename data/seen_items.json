@@ -14783,5 +14783,38 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-24T11:23:18Z"
+  },
+  "v2:a4fce27e7df1afa68e7113e1": {
+    "notified": false,
+    "date": "24-12-2026",
+    "date_end": "08-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:a4fce27e7df1afa68e7113e1",
+    "legacy_ids": [
+      "a48308b275f22ea6"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Conferimento Rifiuti Solidi Urbani\" - Ditta Irpiniambiente S.P.A. - Periodo Novembre 2026",
+    "num_pub": "732",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "101",
+    "register_number": ""
+  },
+  "v2:2a0efbd09069c4c7bfaba3a0": {
+    "notified": false,
+    "identity_version": 2,
+    "primary_id": "v2:2a0efbd09069c4c7bfaba3a0",
+    "legacy_ids": [
+      "3d90c73ceb0aa874"
+    ],
+    "title": "Liquidazione di spesa preventivamente impegnata per \"Fornitura materiali di consumo cantieri del Comune di Roccabascerana\" - Ditta: M.G. S.R.L.S.",
+    "num_pub": "734",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "107",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new"
   }
 }
