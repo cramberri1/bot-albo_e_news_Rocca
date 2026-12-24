@@ -14817,5 +14817,21 @@
     "delivery_pending": true,
     "pending_kind": "new",
     "pending_version": ""
+  },
+  "v2:6eea5f7647f243726e4972ed": {
+    "notified": false,
+    "identity_version": 2,
+    "primary_id": "v2:6eea5f7647f243726e4972ed",
+    "legacy_ids": [
+      "c847c3eee2faf86e"
+    ],
+    "title": "Affidamento con procedura negoziata senza bando ai sensi dell'articolo 1, comma 2 lettera b) Legge 120/2020, per l'affidamento delle attività di Progettazione e Direzione Lavori e coordinamento sicurezza in fase di progettazione ed esecuzione dell' << INTERVENTO DI MITIGAZIONE DEL RISCHIO IDROGEOLOGICO A SALVAGUARDIA DEL CENTRO ABITATO TUFARA VALLE DEL VALLONE SERRETELLE >> \". CUP: G17C19000090001.\nProvvedimenti: determina di liquidazione saldo competenze tecniche relative alla progettazione esecutiva.",
+    "num_pub": "733",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+    "act_number": "102",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new"
   }
 }
