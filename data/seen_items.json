@@ -14872,9 +14872,25 @@
     "register_number": "",
     "delivery_pending": true,
     "pending_kind": "new",
-    "pending_version": "",
+    "pending_version": "678a1c7a762f612b7cf102c38393a7d565f34c5310b1c9a74580022d8c223a84",
     "date": "24-12-2026",
     "date_end": "08-01-2027",
-    "expired": false
+    "expired": false,
+    "revision_fingerprint": "678a1c7a762f612b7cf102c38393a7d565f34c5310b1c9a74580022d8c223a84",
+    "revision_snapshot": {
+      "date": "24-12-2026",
+      "date_end": "08-01-2027",
+      "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
+      "act_number": "102",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "1ab5a5d447a55de180ce9b38ed8f368814d3f8e648dd6142e0f9ee4dcc99eeff"
+      ],
+      "attachment_name_hashes": [
+        "e32c8da8aa1dab27"
+      ]
+    },
+    "revision": 1
   }
 }
