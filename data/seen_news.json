@@ -1158,5 +1158,14 @@
     "description": "Prima seduta 29/12/2026 ore 10:00",
     "notified": true,
     "delivery_pending": false
+  },
+  "220": {
+    "title": "Proclamazione lutto cittadino",
+    "category": "Avviso",
+    "date": "24-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_220.html",
+    "description": "dalle ore 15:00 alle ore 17:00",
+    "notified": false,
+    "delivery_pending": true
   }
 }
