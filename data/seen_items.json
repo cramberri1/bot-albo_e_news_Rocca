@@ -14834,9 +14834,7 @@
     "sender": "AREA TECNICA E DI VIGILANZA - SEDE",
     "act_number": "107",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "ca3f533be4b6b76941f8a44d6086c0747fa8e1c11bcfe31ac98dea58456babac",
+    "delivery_pending": false,
     "date": "24-12-2026",
     "date_end": "08-01-2027",
     "expired": false,
@@ -14855,7 +14853,8 @@
         "27203f0cf0d8c78a"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-24T11:57:15Z"
   },
   "v2:6eea5f7647f243726e4972ed": {
     "notified": false,
