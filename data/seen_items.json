@@ -14765,9 +14765,7 @@
     "sender": "SINDACO COMUNE DI ROCCABASCERANA",
     "act_number": "39",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "d876317e001c980145a805e3a7afaabb240a451adb3cccfa0b4384fd288c2fdf",
+    "delivery_pending": false,
     "revision_fingerprint": "d876317e001c980145a805e3a7afaabb240a451adb3cccfa0b4384fd288c2fdf",
     "revision_snapshot": {
       "date": "24-12-2026",
@@ -14783,6 +14781,7 @@
         "b75ae8666a07824a"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-24T11:23:18Z"
   }
 }
