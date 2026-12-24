@@ -14857,7 +14857,7 @@
     "last_revision_check_at": "2026-12-24T11:57:15Z"
   },
   "v2:6eea5f7647f243726e4972ed": {
-    "notified": false,
+    "notified": true,
     "identity_version": 2,
     "primary_id": "v2:6eea5f7647f243726e4972ed",
     "legacy_ids": [
