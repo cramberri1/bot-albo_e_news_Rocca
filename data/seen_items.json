@@ -14909,9 +14909,7 @@
     "sender": "COMANDO POLIZIA MUNICIPALE ARIENZO",
     "act_number": "",
     "register_number": "",
-    "delivery_pending": true,
-    "pending_kind": "new",
-    "pending_version": "53f799a9890a22c702cc038693afb9c6db16339018fa89e362ceb3b07af2fa80",
+    "delivery_pending": false,
     "revision_fingerprint": "53f799a9890a22c702cc038693afb9c6db16339018fa89e362ceb3b07af2fa80",
     "revision_snapshot": {
       "date": "28-12-2026",
@@ -14927,6 +14925,7 @@
         "d8324bc8fa31555c"
       ]
     },
-    "revision": 1
+    "revision": 1,
+    "last_revision_check_at": "2026-12-28T17:47:07Z"
   }
 }
