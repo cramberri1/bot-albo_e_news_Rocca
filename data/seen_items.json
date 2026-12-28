@@ -14891,5 +14891,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-28T10:41:53Z"
+  },
+  "v2:c1ded630db60dd53e53b1e25": {
+    "notified": false,
+    "date": "28-12-2026",
+    "date_end": "17-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:c1ded630db60dd53e53b1e25",
+    "legacy_ids": [
+      "0a904e1b395dc673",
+      "v2:c1ded630db60dd53e53b1e25"
+    ],
+    "title": "Deposito atto identificato dal n. 202502278000000138",
+    "num_pub": "735",
+    "tipo": "AVVISI DI DEPOSITO",
+    "sender": "COMANDO POLIZIA MUNICIPALE ARIENZO",
+    "act_number": "",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "53f799a9890a22c702cc038693afb9c6db16339018fa89e362ceb3b07af2fa80",
+    "revision_fingerprint": "53f799a9890a22c702cc038693afb9c6db16339018fa89e362ceb3b07af2fa80",
+    "revision_snapshot": {
+      "date": "28-12-2026",
+      "date_end": "17-01-2027",
+      "sender": "COMANDO POLIZIA MUNICIPALE ARIENZO",
+      "act_number": "",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "3a970ece626da55700099b12a40a95d4a503bae870474c1578e1c073cfe7ebc6"
+      ],
+      "attachment_name_hashes": [
+        "d8324bc8fa31555c"
+      ]
+    },
+    "revision": 1
   }
 }
