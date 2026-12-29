@@ -15008,14 +15008,34 @@
     "identity_version": 2,
     "primary_id": "v2:c5486e0f9e9106afd5de61c8",
     "legacy_ids": [
-      "638cb963724a7cc6"
+      "638cb963724a7cc6",
+      "v2:c5486e0f9e9106afd5de61c8"
     ],
     "title": "Liquidazione fornitura energia elettrica a favore della società Unica Spa - Periodo settembre/ottobre 2026",
     "num_pub": "743",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "269",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "7c585beb9db679e866fe27639933cf12ea2db56354f6407900aad386e5c8cdc3",
+    "revision_fingerprint": "7c585beb9db679e866fe27639933cf12ea2db56354f6407900aad386e5c8cdc3",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "269",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "416e96047fd692f5112c8ee317ce3741a1da1c064b1972a045542d410a427299"
+      ],
+      "attachment_name_hashes": [
+        "b592225cbbff966f"
+      ]
+    },
+    "revision": 1
   },
   "v2:55f3b9a13b418588f65da004": {
     "notified": false,
