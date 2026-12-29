@@ -15044,14 +15044,34 @@
     "identity_version": 2,
     "primary_id": "v2:55f3b9a13b418588f65da004",
     "legacy_ids": [
-      "b100f14dcd3e1db4"
+      "b100f14dcd3e1db4",
+      "v2:55f3b9a13b418588f65da004"
     ],
     "title": "Liquidazione VI Acconto - servizio di revisione generale della numerazione civica esterna, mediante il rilievo capillare degli accessi e delle vie/piazze esistenti sul territorio comunale, l'attività di supporto agli adempimenti ISTAT ed il successivo aggiornamento della numerazione civica su base cartografica e anagrafica",
     "num_pub": "742",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "267",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "f33e5aa2d0606cd07b092f2378bb2ed0cdfbd88cc4891203bfc14933bf9732e0",
+    "revision_fingerprint": "f33e5aa2d0606cd07b092f2378bb2ed0cdfbd88cc4891203bfc14933bf9732e0",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "267",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "0519d41ddf557807b319846e9d32f5f53532ad918705cfa652f590c1567e3dd6"
+      ],
+      "attachment_name_hashes": [
+        "7dcd3b934f892895"
+      ]
+    },
+    "revision": 1
   },
   "v2:f0a4ae30637c8b1d975a533c": {
     "notified": false,
