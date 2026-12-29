@@ -15224,14 +15224,34 @@
     "identity_version": 2,
     "primary_id": "v2:2095d1674e5980e1addb2677",
     "legacy_ids": [
-      "b505d8715eead668"
+      "b505d8715eead668",
+      "v2:2095d1674e5980e1addb2677"
     ],
     "title": "Rimborso cedole librarie alunni residenti nel Comune di Roccabascerana frequentanti scuole comuni limitrofi",
     "num_pub": "737",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "283",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "323f1c7ee860e1233c07ee7467b68ee145119837c4c8617be15661a4c6deca9d",
+    "revision_fingerprint": "323f1c7ee860e1233c07ee7467b68ee145119837c4c8617be15661a4c6deca9d",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "283",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "6c8a6cdcc491e09e6b159218e0cbb1d5229ae30f2e17e6f73f15fb8edab09564"
+      ],
+      "attachment_name_hashes": [
+        "172067f89962bf1a"
+      ]
+    },
+    "revision": 1
   },
   "v2:03293c27beedb3b8eeca68b2": {
     "notified": false,
