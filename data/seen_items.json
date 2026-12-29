@@ -15080,14 +15080,34 @@
     "identity_version": 2,
     "primary_id": "v2:f0a4ae30637c8b1d975a533c",
     "legacy_ids": [
-      "514fbc89f97a8c85"
+      "514fbc89f97a8c85",
+      "v2:f0a4ae30637c8b1d975a533c"
     ],
     "title": "Rimborso spese vive avv. Francesco Santaniello, giudizio di opposizione atto di precetto ex 615, 617 c.p.c. B.F.F. BANK S.P.A contro Comune di Roccabascerana",
     "num_pub": "741",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "266",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "060ffc9ecfdf66f96062db230218a60bc0e3b4bb03356cb38be15b1a03f0717b",
+    "revision_fingerprint": "060ffc9ecfdf66f96062db230218a60bc0e3b4bb03356cb38be15b1a03f0717b",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "266",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "17eb97ca89780a5215a4c287dd53730e84365a8407e3d9a5992151e411fd2707"
+      ],
+      "attachment_name_hashes": [
+        "ecb53fb6af106f2b"
+      ]
+    },
+    "revision": 1
   },
   "v2:af1c272ce45986969a8618bf": {
     "notified": false,
