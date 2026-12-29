@@ -14972,14 +14972,34 @@
     "identity_version": 2,
     "primary_id": "v2:889d2d34b704da8f6e9590e4",
     "legacy_ids": [
-      "2a4f9adf0f5a8134"
+      "2a4f9adf0f5a8134",
+      "v2:889d2d34b704da8f6e9590e4"
     ],
     "title": "Servizio di mensa scolastica mese di novembre 2026 - liquidazione",
     "num_pub": "744",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "270",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "9771fabefc56f1de478da0b3f1f203219a15c03432f4b8845edaabb9cb18ab9f",
+    "revision_fingerprint": "9771fabefc56f1de478da0b3f1f203219a15c03432f4b8845edaabb9cb18ab9f",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "270",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "93b2b0d8b13bd5239c7003b49a8507568e67afd1c99bea5a8e062487eeaf188d"
+      ],
+      "attachment_name_hashes": [
+        "cdb3942402533277"
+      ]
+    },
+    "revision": 1
   },
   "v2:c5486e0f9e9106afd5de61c8": {
     "notified": false,
