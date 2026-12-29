@@ -15188,14 +15188,34 @@
     "identity_version": 2,
     "primary_id": "v2:eb17ee3c834d9a2a1b6d695c",
     "legacy_ids": [
-      "0751b2481deb87df"
+      "0751b2481deb87df",
+      "v2:eb17ee3c834d9a2a1b6d695c"
     ],
     "title": "Collocamento presso idonea comunità di quattro minori, su disposizione del tribunale dei Minori di Napoli - Liquidazione di spesa periodo ottobre/novembre 2026",
     "num_pub": "738",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "274",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "1a2f22d6d33d9d9cfa414df85a360ff281d6a9d9591ebd49bb1fe05fd0c7870a",
+    "revision_fingerprint": "1a2f22d6d33d9d9cfa414df85a360ff281d6a9d9591ebd49bb1fe05fd0c7870a",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "274",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "c68fdb78c6647952c74d3424859b17c8a12dedc0604973aab4ff2e97888c02ae"
+      ],
+      "attachment_name_hashes": [
+        "729794f7de8600da"
+      ]
+    },
+    "revision": 1
   },
   "v2:2095d1674e5980e1addb2677": {
     "notified": false,
