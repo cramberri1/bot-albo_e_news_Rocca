@@ -14927,5 +14927,195 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-29T06:16:32Z"
+  },
+  "v2:4ba2771bd2bb7029095dd090": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:4ba2771bd2bb7029095dd090",
+    "legacy_ids": [
+      "d508c7e429466068",
+      "v2:4ba2771bd2bb7029095dd090"
+    ],
+    "title": "Liquidazione del servizio di trasporto alunni alla Sellitto Turismo srl - novembre 2026",
+    "num_pub": "745",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "271",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "92fb1b0463b4a14bbd7ed78c31e9d7579ff8ce0154648390f47d31286df2cb3e",
+    "revision_fingerprint": "92fb1b0463b4a14bbd7ed78c31e9d7579ff8ce0154648390f47d31286df2cb3e",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "271",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "dcb1c5416801557ec3a91c878415a89b36bd3bf758271106a51cc85510737395"
+      ],
+      "attachment_name_hashes": [
+        "eaf96ada6bb39bdf"
+      ]
+    },
+    "revision": 1
+  },
+  "v2:889d2d34b704da8f6e9590e4": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:889d2d34b704da8f6e9590e4",
+    "legacy_ids": [
+      "2a4f9adf0f5a8134"
+    ],
+    "title": "Servizio di mensa scolastica mese di novembre 2026 - liquidazione",
+    "num_pub": "744",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "270",
+    "register_number": ""
+  },
+  "v2:c5486e0f9e9106afd5de61c8": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:c5486e0f9e9106afd5de61c8",
+    "legacy_ids": [
+      "638cb963724a7cc6"
+    ],
+    "title": "Liquidazione fornitura energia elettrica a favore della società Unica Spa - Periodo settembre/ottobre 2026",
+    "num_pub": "743",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "269",
+    "register_number": ""
+  },
+  "v2:55f3b9a13b418588f65da004": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:55f3b9a13b418588f65da004",
+    "legacy_ids": [
+      "b100f14dcd3e1db4"
+    ],
+    "title": "Liquidazione VI Acconto - servizio di revisione generale della numerazione civica esterna, mediante il rilievo capillare degli accessi e delle vie/piazze esistenti sul territorio comunale, l'attività di supporto agli adempimenti ISTAT ed il successivo aggiornamento della numerazione civica su base cartografica e anagrafica",
+    "num_pub": "742",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "267",
+    "register_number": ""
+  },
+  "v2:f0a4ae30637c8b1d975a533c": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:f0a4ae30637c8b1d975a533c",
+    "legacy_ids": [
+      "514fbc89f97a8c85"
+    ],
+    "title": "Rimborso spese vive avv. Francesco Santaniello, giudizio di opposizione atto di precetto ex 615, 617 c.p.c. B.F.F. BANK S.P.A contro Comune di Roccabascerana",
+    "num_pub": "741",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "266",
+    "register_number": ""
+  },
+  "v2:af1c272ce45986969a8618bf": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:af1c272ce45986969a8618bf",
+    "legacy_ids": [
+      "e00037ff519bba56"
+    ],
+    "title": "Liquidazione a favore di Halley Campania per Supporto Ufficio Tributi",
+    "num_pub": "740",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "281",
+    "register_number": ""
+  },
+  "v2:d6d042ed94d307ff9b61628e": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:d6d042ed94d307ff9b61628e",
+    "legacy_ids": [
+      "2bff98994d5a969b"
+    ],
+    "title": "Collocamento presso idonea comunità di quattro minori, su disposizione del tribunale dei Minori di Napoli - Liquidazione di spesa periodo  20 ottobre - 30 novembre 2026",
+    "num_pub": "739",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "278",
+    "register_number": ""
+  },
+  "v2:eb17ee3c834d9a2a1b6d695c": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:eb17ee3c834d9a2a1b6d695c",
+    "legacy_ids": [
+      "0751b2481deb87df"
+    ],
+    "title": "Collocamento presso idonea comunità di quattro minori, su disposizione del tribunale dei Minori di Napoli - Liquidazione di spesa periodo ottobre/novembre 2026",
+    "num_pub": "738",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "274",
+    "register_number": ""
+  },
+  "v2:2095d1674e5980e1addb2677": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:2095d1674e5980e1addb2677",
+    "legacy_ids": [
+      "b505d8715eead668"
+    ],
+    "title": "Rimborso cedole librarie alunni residenti nel Comune di Roccabascerana frequentanti scuole comuni limitrofi",
+    "num_pub": "737",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "283",
+    "register_number": ""
+  },
+  "v2:03293c27beedb3b8eeca68b2": {
+    "notified": false,
+    "date": "29-12-2026",
+    "date_end": "13-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:03293c27beedb3b8eeca68b2",
+    "legacy_ids": [
+      "86a0a3da27ea3b46"
+    ],
+    "title": "Liquidazione del servizio di trasporto scolastico alunni disabili alla \"Sellitto Turismo srl\" - novembre 2026",
+    "num_pub": "736",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "276",
+    "register_number": ""
   }
 }
