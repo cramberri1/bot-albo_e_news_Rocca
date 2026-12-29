@@ -15260,13 +15260,33 @@
     "identity_version": 2,
     "primary_id": "v2:03293c27beedb3b8eeca68b2",
     "legacy_ids": [
-      "86a0a3da27ea3b46"
+      "86a0a3da27ea3b46",
+      "v2:03293c27beedb3b8eeca68b2"
     ],
     "title": "Liquidazione del servizio di trasporto scolastico alunni disabili alla \"Sellitto Turismo srl\" - novembre 2026",
     "num_pub": "736",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "276",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "aece0aaebf52afad4ad663ee04ebe6b8594f997697cbf5c9bf6f2f20a1d0dc21",
+    "revision_fingerprint": "aece0aaebf52afad4ad663ee04ebe6b8594f997697cbf5c9bf6f2f20a1d0dc21",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "276",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "f7cbba474dd0698ef228a6b54d4b2b1f2fe8a94409b66e344330fce0e29a4557"
+      ],
+      "attachment_name_hashes": [
+        "88d3601ca89cf9f5"
+      ]
+    },
+    "revision": 1
   }
 }
