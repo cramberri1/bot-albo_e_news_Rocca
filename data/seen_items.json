@@ -15116,14 +15116,34 @@
     "identity_version": 2,
     "primary_id": "v2:af1c272ce45986969a8618bf",
     "legacy_ids": [
-      "e00037ff519bba56"
+      "e00037ff519bba56",
+      "v2:af1c272ce45986969a8618bf"
     ],
     "title": "Liquidazione a favore di Halley Campania per Supporto Ufficio Tributi",
     "num_pub": "740",
     "tipo": "DETERMINAZIONI",
     "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
     "act_number": "281",
-    "register_number": ""
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "54342b1e004a15e5cb7e48a372d109668a66f4e99765447ec42dc92ac8d0808a",
+    "revision_fingerprint": "54342b1e004a15e5cb7e48a372d109668a66f4e99765447ec42dc92ac8d0808a",
+    "revision_snapshot": {
+      "date": "29-12-2026",
+      "date_end": "13-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "281",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "05999618fbd86c5b7ca418ae6c216c127c1d3f0d92654e92638bdeca31de48f1"
+      ],
+      "attachment_name_hashes": [
+        "67efece4c750ab05"
+      ]
+    },
+    "revision": 1
   },
   "v2:d6d042ed94d307ff9b61628e": {
     "notified": false,
