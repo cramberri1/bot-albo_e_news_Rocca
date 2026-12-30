@@ -15287,5 +15287,42 @@
     },
     "revision": 1,
     "last_revision_check_at": "2026-12-30T10:35:08Z"
+  },
+  "v2:6507d8e9c586a5cbc833d588": {
+    "notified": false,
+    "date": "30-12-2026",
+    "date_end": "14-01-2027",
+    "expired": false,
+    "identity_version": 2,
+    "primary_id": "v2:6507d8e9c586a5cbc833d588",
+    "legacy_ids": [
+      "484f877b1fa64658",
+      "v2:6507d8e9c586a5cbc833d588"
+    ],
+    "title": "Compenso spettante ai Componenti della commissione esaminatrice del Concorso Pubblico per la copertura di n 1 posto di Istruttore Tecnico",
+    "num_pub": "746",
+    "tipo": "DETERMINAZIONI",
+    "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+    "act_number": "294",
+    "register_number": "",
+    "delivery_pending": true,
+    "pending_kind": "new",
+    "pending_version": "ddb3e3c32b802d7d3ed81587a8e82a992ae4ad3129a59b24a6510622b5ee0b0c",
+    "revision_fingerprint": "ddb3e3c32b802d7d3ed81587a8e82a992ae4ad3129a59b24a6510622b5ee0b0c",
+    "revision_snapshot": {
+      "date": "30-12-2026",
+      "date_end": "14-01-2027",
+      "sender": "AREA AMMINISTRATIVA E FINANZIARIA",
+      "act_number": "294",
+      "register_number": "",
+      "attachment_count": 1,
+      "attachment_sha256": [
+        "916bf8d6e8e5e406562036ec1d2eedf006fd200f265bce854f6623eb72623143"
+      ],
+      "attachment_name_hashes": [
+        "8721308c2083d96c"
+      ]
+    },
+    "revision": 1
   }
 }
