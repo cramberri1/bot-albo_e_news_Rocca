@@ -1167,5 +1167,14 @@
     "description": "dalle ore 15:00 alle ore 17:00",
     "notified": true,
     "delivery_pending": false
+  },
+  "221": {
+    "title": "Mensa scolastica",
+    "category": "Avviso",
+    "date": "30-12-2026",
+    "url": "https://www.comune.roccabascerana.av.it/novita/avvisi/novita_221.html",
+    "description": "Tariffa ticket mensa anno 2027",
+    "notified": false,
+    "delivery_pending": true
   }
 }
